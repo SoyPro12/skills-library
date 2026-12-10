@@ -5,7 +5,7 @@ Sterren zijn een momentopname van 2026-12-10.
 ## Browser, web en scraping
 | Naam | Repo | Wat het doet |
 |---|---|---|
-| Playwright | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) *(te bevestigen, of [microsoft/playwright](https://github.com/microsoft/playwright))* | Browser automatiseren en testen vanuit een agent |
+| Playwright | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser automatiseren en testen vanuit een agent |
 | chrome mcp | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) *(te bevestigen)* | Chrome DevTools voor coding agents: debuggen, performance, netwerk |
 | scrapling | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scraping-framework dat ook bot-beveiliging aankan |
 | agent-desktop | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Computer-use CLI voor AI agents |
