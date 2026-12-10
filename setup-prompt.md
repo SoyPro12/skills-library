@@ -1,0 +1,36 @@
+# Setup-prompt voor nieuwe projecten
+
+Plak de prompt hieronder in de eerste sessie van een nieuw project (Claude Code, in de map van het project). Hij installeert de basislijst uit [baseline.md](baseline.md) op projectniveau en schrijft in `CLAUDE.md` wanneer het project elke skill moet gebruiken.
+
+Laatst bijgewerkt: 2026-12-10. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
+
+```
+Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). Installeer ze op projectniveau, zodat ze in de repo vastliggen en elke sessie ze heeft, en zorg dat het project ze ook echt gebruikt.
+
+1. Controleer eerst wat er al is: `claude plugin list`, `claude mcp list` en een bestaande CLAUDE.md. Sla over wat al geïnstalleerd is. Bekijk bij twijfel de README van de repo voor het actuele installatiecommando; die gaat voor op wat hieronder staat.
+
+2. Installeer (scope project, zodat het in .claude/settings.json en .mcp.json terechtkomt):
+   - skill-creator: `claude plugin install skill-creator@claude-plugins-official --scope project`
+   - claude-code-setup: `claude plugin install claude-code-setup@claude-plugins-official --scope project`
+   - agent-skills: `claude plugin marketplace add addyosmani/agent-skills --scope project` en dan `claude plugin install agent-skills@addy-agent-skills --scope project`
+   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf.
+   - Humanizer: `claude plugin marketplace add blader/humanizer --scope project` en dan `claude plugin install humanizer@humanizer --scope project`
+   - obsidian-skills: `claude plugin marketplace add obsidianmd/obsidian-skills --scope project` en dan `claude plugin install obsidian@obsidian-skills --scope project`
+   - planning-with-files: `claude plugin marketplace add OthmanAdi/planning-with-files --scope project` en dan `claude plugin install planning-with-files@planning-with-files --scope project`
+   - Playwright MCP: `claude mcp add playwright --scope project -- npx @playwright/mcp@latest`
+   Lukt een installatie niet, ga dan door met de rest en meld aan het einde wat mislukte en waarom.
+
+3. Voeg aan CLAUDE.md (maak het aan als het niet bestaat) een sectie "Basis-skills" toe met deze regels, aangepast aan wat dit project doet:
+   - planning-with-files: gebruik bij elke taak van meer dan een paar stappen; hou plan, bevindingen en voortgang bij in bestanden in plaats van alleen in de chat.
+   - agent-skills: volg deze skills bij het bouwen: eerst een korte spec, test-driven werken, en een code review voor je iets als klaar meldt.
+   - claude-mem / mem-search: zoek bij de start van een taak in het geheugen naar eerdere beslissingen en werk over dit onderwerp; herhaal geen werk dat al gedaan is.
+   - Playwright: test elke wijziging aan een web-app of pagina in een echte browser en bekijk het resultaat voor je zegt dat het werkt.
+   - Humanizer: haal elke tekst voor mensen (README, documentatie, berichten, UI-teksten) door Humanizer voor je hem oplevert.
+   - obsidian-skills: notities voor mijn Obsidian-vault schrijf je in Obsidian-flavored Markdown (wikilinks, callouts, properties); gebruik Bases en Canvas waar dat past.
+   - skill-creator: als een werkwijze in dit project voor de tweede keer terugkomt, stel voor er een skill van te maken.
+   - claude-code-setup: draai de automation-recommender nu één keer en opnieuw als het project sterk verandert.
+
+4. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
+
+5. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, en de toegevoegde CLAUDE.md-sectie. Commit .claude/settings.json, .mcp.json en CLAUDE.md met de boodschap "Basis-skills opzetten".
+```

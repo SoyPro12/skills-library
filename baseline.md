@@ -2,27 +2,29 @@
 
 Skills en repo's die in elk project van Jonas thuishoren, los van de stack. Jonas werkt met Obsidian, dus Obsidian-skills horen erbij. Gesorteerd van meeste naar minste GitHub-sterren. Momentopname van 2026-12-10; de wekelijkse scan werkt de sterren bij.
 
+Nieuwe projecten zet je op met [setup-prompt.md](setup-prompt.md).
+
 ## Basis
-| Naam | ★ Stars | Repo | Waarom in elk project |
-|---|---:|---|---|
-| superpowers | 335.751 | [obra/superpowers](https://github.com/obra/superpowers) | Vaste ontwikkelmethode: brainstormen, plannen, testen en reviewen in elk project |
-| skill-creator | 206.557 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Werkwijzen uit een project snel omzetten in een eigen skill |
-| Humanizer | 79.025 | [blader/humanizer](https://github.com/blader/humanizer) | Teksten, README's en berichten minder AI-achtig laten klinken |
-| obsidian-skills (incl. obsidian-markdown) | 57.781 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven |
-| Playwright | 40.863 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Elke web-app of pagina in een echte browser testen en bekijken |
-| planning-with-files | 28.464 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning en voortgang van lange taken in bestanden bijhouden |
+| Naam | ★ Stars | Repo | Waarom in elk project | In setup-prompt |
+|---|---:|---|---|:---:|
+| superpowers | 335.751 | [obra/superpowers](https://github.com/obra/superpowers) | Vaste ontwikkelmethode: brainstormen, plannen, testen en reviewen in elk project | nee (Jonas' keuze) |
+| skill-creator | 206.557 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Werkwijzen uit een project snel omzetten in een eigen skill | ja |
+| agent-skills | 123.882 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Productie-engineering skills: specs, TDD, code review, debuggen | ja |
+| claude-mem (mem-search) | 122.445 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Geheugen over sessies heen, doorzoekbaar met mem-search | ja |
+| Humanizer | 79.025 | [blader/humanizer](https://github.com/blader/humanizer) | Teksten, README's en berichten minder AI-achtig laten klinken | ja |
+| obsidian-skills (incl. obsidian-markdown) | 57.781 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven | ja |
+| Playwright | 40.863 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Elke web-app of pagina in een echte browser testen en bekijken | ja |
+| planning-with-files | 28.464 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning en voortgang van lange taken in bestanden bijhouden | ja |
+| claude-code-setup |  | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Bekijkt een project en beveelt hooks, skills en MCP-servers aan | ja |
 
 ## Kandidaten, eerst bevestigen
-Deze passen waarschijnlijk in de basislijst, maar het juiste repo is nog niet bevestigd (zie *(te bevestigen)* in catalog.md). Jonas beslist; tot dan niet voorstellen als basis.
+Deze passen misschien in de basislijst, maar het juiste repo is nog niet bevestigd (zie *(te bevestigen)* in catalog.md). Jonas beslist; tot dan niet voorstellen als basis.
 
 | Naam | ★ Stars | Repo (gok) | Waarom misschien basis |
 |---|---:|---|---|
-| agent-skills | 123.882 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Algemene engineering-skills voor coding agents |
-| mem-search | 122.445 | skill in [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Geheugen over sessies heen, in elk project nuttig |
 | obsidian-templates | 5.445 | [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) | Vaste notitie-templates in Obsidian |
-| Claude-code-setup |  | plugin `claude-code-setup` van Anthropic | Beveelt per project automatiseringen voor Claude Code aan |
 
 ## Hoe deze lijst bijgewerkt wordt
-- De wekelijkse scan stelt nieuwe basis-kandidaten voor in `inbox.md`, onder "Voorstel voor de basislijst". Criterium: algemeen bruikbaar in elk project (niet stack- of domeinspecifiek), of nuttig voor Obsidian.
+- De wekelijkse scan stelt nieuwe basis-kandidaten voor in `inbox.md`, onder "Voorstel voor de basislijst", met het installatiecommando en wanneer je het gebruikt. Criterium: algemeen bruikbaar in elk project (niet stack- of domeinspecifiek), of nuttig voor Obsidian.
 - De scan werkt elke week de sterren in deze lijst bij, maar voegt zelf niets toe of verwijdert niets.
-- Wat Jonas goedkeurt, komt in de tabel "Basis" (en in catalog.md), op de juiste plaats volgens sterren.
+- Wat Jonas goedkeurt, komt in de tabel "Basis" (en in catalog.md), op de juiste plaats volgens sterren. Werk dan ook [setup-prompt.md](setup-prompt.md) bij: een regel in stap 2 (installeren) en een regel in stap 3 (wanneer gebruiken), en zet de datum bovenaan op vandaag.

@@ -57,14 +57,14 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | ponytail | 208.183 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Laat agents minimale code schrijven, geen over-engineering |
 | skill-creator | 206.557 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Officiële skill om skills te maken en testen |
 | graphify | 159.300 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Codebase + docs als doorzoekbare kennisgraaf |
-| agent-skills | 123.882 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) *(te bevestigen)* | Productie-engineering skills voor coding agents |
-| mem-search | 122.445 | skill in [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) *(te bevestigen)* | Doorzoekbaar geheugen over sessies heen |
+| agent-skills | 123.882 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Productie-engineering skills voor coding agents |
+| mem-search | 122.445 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (mem-search is de zoek-skill) | Doorzoekbaar geheugen over sessies heen |
 | understand | 96.055 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Code omzetten naar een interactieve kennisgraaf |
 | last30days | 83.024 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Onderzoekt een onderwerp over Reddit, X, enz. van de laatste 30 dagen |
 | Headroom | 81.817 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Comprimeert tool-output en context, minder tokens |
 | craft anything | 51.238 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | Begrijpen hoe software werkt en zelf nabouwen |
 | planning-with-files | 28.464 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Persistente planning in bestanden voor lange taken |
-| Claude-code-setup |  | plugin `claude-code-setup` van Anthropic *(te bevestigen)* | Beveelt automatiseringen voor Claude Code aan |
+| Claude-code-setup |  | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Beveelt automatiseringen voor Claude Code aan |
 
 ## LLM-toegang en routing
 | Naam | ★ Stars | Repo | Wat het doet |
