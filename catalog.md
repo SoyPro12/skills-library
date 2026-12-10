@@ -5,19 +5,19 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 ## Browser, web en scraping
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| scrapling | 108.838 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scraping-framework dat ook bot-beveiliging aankan |
-| chrome mcp | 63.227 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) *(te bevestigen)* | Chrome DevTools voor coding agents: debuggen, performance, netwerk |
-| Playwright | 40.862 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser automatiseren en testen vanuit een agent |
+| scrapling | 108.840 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scraping-framework dat ook bot-beveiliging aankan |
+| chrome mcp | 63.228 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) *(te bevestigen)* | Chrome DevTools voor coding agents: debuggen, performance, netwerk |
+| Playwright | 40.863 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser automatiseren en testen vanuit een agent |
 | agent-desktop | 28.706 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Computer-use CLI voor AI agents |
 | perplexity | 2.691 | [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) *(te bevestigen)* | Officiële Perplexity MCP-server voor webonderzoek |
 
 ## Design, UI en animatie
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| tasteskill | 127.790 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Geeft agents "smaak": art direction en referentiebeelden |
-| Impeccable | 124.775 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Designvocabulaire om een agent te sturen en te laten reviewen |
+| tasteskill | 127.792 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Geeft agents "smaak": art direction en referentiebeelden |
+| Impeccable | 124.778 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Designvocabulaire om een agent te sturen en te laten reviewen |
 | React Bits | 53.922 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | Grote bibliotheek van geanimeerde React/Next.js componenten |
-| unslop | 28.469 | [heydamir/unslop](https://github.com/heydamir/unslop) | Maakt AI-ogende UI tot een echt ontworpen interface |
+| unslop | 28.470 | [heydamir/unslop](https://github.com/heydamir/unslop) | Maakt AI-ogende UI tot een echt ontworpen interface |
 | GSAP skills | 19.760 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Officiële skills om GSAP-animaties correct te gebruiken |
 | Transitions.dev | 6.809 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 43+ UI-transities, verpakt als skill |
 | designlang | 5.301 | [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | Haalt het volledige design system (tokens) uit een website |
@@ -25,23 +25,23 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 ## Schrijven, marketing en prompts
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| Humanizer | 79.022 | [blader/humanizer](https://github.com/blader/humanizer) | Haalt AI-schrijfkenmerken uit tekst |
+| Humanizer | 79.025 | [blader/humanizer](https://github.com/blader/humanizer) | Haalt AI-schrijfkenmerken uit tekst |
 | marketingskills | 65.538 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | CRO, copywriting, SEO, analytics, growth |
 | copywriting | 65.538 | skill in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Copywriting-skill uit de marketingskills-set |
 | brag | 23.893 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Maakt van een project een korte launch-video |
-| prompt-master | 16.787 | [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) | Schrijft accurate prompts voor elke AI-tool |
+| prompt-master | 16.789 | [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) | Schrijft accurate prompts voor elke AI-tool |
 
 ## Video
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| moneyprinterturbo | 148.653 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Genereert korte video's uit een onderwerp |
-| hyperframes | 98.165 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI-video-editor |
+| moneyprinterturbo | 148.655 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Genereert korte video's uit een onderwerp |
+| hyperframes | 98.166 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI-video-editor |
 
 ## Obsidian en kennisbeheer
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| obsidian-skills | 57.780 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Officiële skills: Markdown, Bases, JSON Canvas |
-| obsidian-markdown | 57.780 | skill in [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Obsidian-flavored Markdown schrijven |
+| obsidian-skills | 57.781 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Officiële skills: Markdown, Bases, JSON Canvas |
+| obsidian-markdown | 57.781 | skill in [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Obsidian-flavored Markdown schrijven |
 | obsidian-releases | 24.080 | [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Officiële lijst van community-plugins en thema's |
 | kepano-obsidian | 6.964 | [kepano/kepano-obsidian](https://github.com/kepano/kepano-obsidian) | Vault-template van de Obsidian-CEO |
 | obsidian-templates | 5.445 | [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) *(te bevestigen)* | Template-plugin voor Obsidian |
@@ -50,34 +50,34 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 ## Agent-workflow, geheugen en codebegrip
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| REA | 495.227 | [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything |
-| mattpocock/skills | 344.009 | [mattpocock/skills](https://github.com/mattpocock/skills) | Engineering-skills van Matt Pocock |
-| superpowers | 335.745 | [obra/superpowers](https://github.com/obra/superpowers) | Skills-framework en ontwikkelmethode voor agents |
-| ECC | 320.529 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | Agent-harness: skills, instincts, geheugen, security |
-| ponytail | 208.177 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Laat agents minimale code schrijven, geen over-engineering |
-| skill-creator | 206.555 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Officiële skill om skills te maken en testen |
-| graphify | 159.297 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Codebase + docs als doorzoekbare kennisgraaf |
+| REA | 495.235 | [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything |
+| mattpocock/skills | 344.011 | [mattpocock/skills](https://github.com/mattpocock/skills) | Engineering-skills van Matt Pocock |
+| superpowers | 335.751 | [obra/superpowers](https://github.com/obra/superpowers) | Skills-framework en ontwikkelmethode voor agents |
+| ECC | 320.538 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | Agent-harness: skills, instincts, geheugen, security |
+| ponytail | 208.183 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Laat agents minimale code schrijven, geen over-engineering |
+| skill-creator | 206.557 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Officiële skill om skills te maken en testen |
+| graphify | 159.300 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Codebase + docs als doorzoekbare kennisgraaf |
 | agent-skills | 123.882 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) *(te bevestigen)* | Productie-engineering skills voor coding agents |
-| mem-search | 122.443 | skill in [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) *(te bevestigen)* | Doorzoekbaar geheugen over sessies heen |
+| mem-search | 122.445 | skill in [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) *(te bevestigen)* | Doorzoekbaar geheugen over sessies heen |
 | understand | 96.055 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Code omzetten naar een interactieve kennisgraaf |
-| last30days | 83.023 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Onderzoekt een onderwerp over Reddit, X, enz. van de laatste 30 dagen |
-| Headroom | 81.816 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Comprimeert tool-output en context, minder tokens |
-| craft anything | 51.235 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | Begrijpen hoe software werkt en zelf nabouwen |
+| last30days | 83.024 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Onderzoekt een onderwerp over Reddit, X, enz. van de laatste 30 dagen |
+| Headroom | 81.817 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Comprimeert tool-output en context, minder tokens |
+| craft anything | 51.238 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | Begrijpen hoe software werkt en zelf nabouwen |
 | planning-with-files | 28.464 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Persistente planning in bestanden voor lange taken |
 | Claude-code-setup |  | plugin `claude-code-setup` van Anthropic *(te bevestigen)* | Beveelt automatiseringen voor Claude Code aan |
 
 ## LLM-toegang en routing
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| omniroute | 93.305 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | OpenAI-compatibele router over honderden providers |
-| freellmapi | 64.110 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | Eén API voor 87 gratis LLM-providers |
+| omniroute | 93.307 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | OpenAI-compatibele router over honderden providers |
+| freellmapi | 64.111 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | Eén API voor 87 gratis LLM-providers |
 
 ## Bots en agents
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| openmausbot | 31.661 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source bot met eigen virtuele machine |
+| openmausbot | 31.662 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source bot met eigen virtuele machine |
 
 ## Security
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
-| ARTEX | 36.011 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) *(te bevestigen, er bestaan meerdere versies)* | Autonoom AI-pentestsysteem, self-hosted |
+| ARTEX | 36.017 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) *(te bevestigen, er bestaan meerdere versies)* | Autonoom AI-pentestsysteem, self-hosted |
