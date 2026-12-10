@@ -1,2 +1,15 @@
 # skills-library
-Catalogus van interessante Claude/agent skills en repo's, met wekelijkse trending-scan
+
+Jonas' catalogus van interessante Claude/agent skills en repo's.
+
+- [catalog.md](catalog.md): alles wat bewaard is, per categorie, met link en korte uitleg
+- [inbox.md](inbox.md): kandidaten uit de wekelijkse trending-scan, nog niet beoordeeld
+- [projects.md](projects.md): korte profielen van Jonas' projecten, om voorstellen te matchen
+
+## Werkwijze
+1. Elke week scant Claude breed naar trending skills/repo's (GitHub, awesome-lijsten, skill-directories, Hacker News).
+2. Nieuwe kandidaten komen in `inbox.md`.
+3. Per project worden de beste matches voorgesteld. Enkel voorstellen: er wordt niets veranderd in andere projecten.
+4. Wat Jonas goedkeurt, verhuist naar `catalog.md`.
+
+Items met *(te bevestigen)* zijn gegokt op basis van de naam; corrigeer gerust.
