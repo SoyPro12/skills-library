@@ -63,6 +63,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | last30days | 83.024 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Onderzoekt een onderwerp over Reddit, X, enz. van de laatste 30 dagen |
 | Headroom | 81.817 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Comprimeert tool-output en context, minder tokens |
 | craft anything | 51.238 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | Begrijpen hoe software werkt en zelf nabouwen |
+| find-skills | 43.200 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Zoekt en installeert skills voor een taak via `npx skills` en skills.sh |
 | planning-with-files | 28.464 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Persistente planning in bestanden voor lange taken |
 | Claude-code-setup |  | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Beveelt automatiseringen voor Claude Code aan |
 
