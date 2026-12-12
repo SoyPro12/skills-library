@@ -4,6 +4,7 @@ Jonas' catalogus van interessante Claude/agent skills en repo's.
 
 - [baseline.md](baseline.md): de basislijst, skills/repo's die in elk project thuishoren
 - [setup-prompt.md](setup-prompt.md): prompt om een nieuw project op te zetten met de basislijst
+- [fable-prompt.md](fable-prompt.md): werkinstructies voor threads die op Fable 5.2 draaien (effort high)
 - [catalog.md](catalog.md): alles wat bewaard is, per categorie, gesorteerd op GitHub-sterren
 - [inbox.md](inbox.md): kandidaten uit de wekelijkse trending-scan, nog niet beoordeeld
 - [projects.md](projects.md): korte profielen van Jonas' projecten, om voorstellen te matchen
