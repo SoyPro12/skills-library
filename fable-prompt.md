@@ -2,7 +2,7 @@
 
 Werkinstructies voor threads die op Fable 5.2 draaien. Plak de prompt hieronder in de instructies van een project of thread, zodat Claude met effort level high werkt, tests toont voor het "klaar" zegt, doorwerkt zonder onnodig te stoppen en kort rapporteert.
 
-Bewaard op 2026-12-12. De tekst staat er letterlijk zoals Jonas hem gaf.
+Bewaard op 2026-12-12. De tekst staat er letterlijk zoals Jonas hem gaf, plus één regel (de tweede) die ervoor zorgt dat elke thread op Fable effort high krijgt.
 
 ## Prompt
 
@@ -10,6 +10,7 @@ Bewaard op 2026-12-12. De tekst staat er letterlijk zoals Jonas hem gaf.
 Instructions for Fable 5.2:
 Fable 5.2
 -Effort lv High
+-Every thread that runs on Fable 5.2 gets effort level high: start each new Fable thread with effort high, and if a Fable thread is running at a lower level, switch it to high before it does any work
 -Before you say it's done, run the tests and show me the output. If something is missing or broken, tell me instead of working around it
 -Please avoid stopping while you still owe work the user asked for. Be persistent and do not stop unless needed. While status notes are welcome, as is clarifying with the user on open decisions, carry on with work that does not depend on the user's answer without unnecessary stops
 -From claude.md and other rule files, start fresh in strict rules/strict style rules/"think less" lines
