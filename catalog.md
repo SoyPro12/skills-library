@@ -43,6 +43,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | obsidian-skills | 58.689 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Officiële skills: Markdown, Bases, JSON Canvas |
 | obsidian-markdown | 58.689 | skill in [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Obsidian-flavored Markdown schrijven |
 | obsidian-releases | 24.161 | [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Officiële lijst van community-plugins en thema's |
+| claude-obsidian | 17.138 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Claude Code-plugin die bronnen in de vault leest, gelinkte notities met bronnen schrijft en een health check doet |
 | kepano-obsidian | 7.085 | [kepano/kepano-obsidian](https://github.com/kepano/kepano-obsidian) | Vault-template van de Obsidian-CEO |
 | obsidian-templates | 5.447 | [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) *(te bevestigen)* | Template-plugin voor Obsidian |
 | obsidian-wiki | 3.981 | [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) *(te bevestigen)* | Agents bouwen en onderhouden een wiki in Obsidian |
@@ -59,6 +60,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | graphify | 160.703 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Codebase + docs als doorzoekbare kennisgraaf |
 | agent-skills | 124.647 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Productie-engineering skills voor coding agents |
 | mem-search | 122.838 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (mem-search is de zoek-skill) | Doorzoekbaar geheugen over sessies heen |
+| archify | 109.849 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Maakt van een idee, plan of codebase een interactief diagram (HTML); `archify-pr` tekent wat een PR verandert |
 | understand | 96.357 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Code omzetten naar een interactieve kennisgraaf |
 | last30days | 84.236 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Onderzoekt een onderwerp over Reddit, X, enz. van de laatste 30 dagen |
 | Headroom | 82.047 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Comprimeert tool-output en context, minder tokens |

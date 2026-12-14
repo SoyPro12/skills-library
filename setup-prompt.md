@@ -2,7 +2,7 @@
 
 Plak de prompt hieronder in de eerste sessie van een nieuw project (Claude Code, in de map van het project). Hij installeert de basislijst uit [baseline.md](baseline.md) op projectniveau en schrijft in `CLAUDE.md` wanneer het project elke skill moet gebruiken.
 
-Laatst bijgewerkt: 2026-12-11. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
+Laatst bijgewerkt: 2026-12-14. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
 
 ```
 Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). Installeer ze op projectniveau, zodat ze in de repo vastliggen en elke sessie ze heeft, en zorg dat het project ze ook echt gebruikt.
@@ -19,6 +19,8 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - planning-with-files: `claude plugin marketplace add OthmanAdi/planning-with-files --scope project` en dan `claude plugin install planning-with-files@planning-with-files --scope project`
    - Playwright MCP: `claude mcp add playwright --scope project -- npx @playwright/mcp@latest`
    - find-skills: `npx skills add vercel-labs/skills --skill find-skills -a claude-code -y` (installeert standaard in het project; vraagt Node.js 22.20 of nieuwer)
+   - archify: `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --copy --yes` (zonder `--global`, zodat het in het project terechtkomt)
+   - claude-obsidian: `claude plugin marketplace add AgriciDaniel/claude-obsidian --scope project` en dan `claude plugin install claude-obsidian@agricidaniel-claude-obsidian --scope project` (vraagt Python 3.11 of nieuwer)
    Lukt een installatie niet, ga dan door met de rest en meld aan het einde wat mislukte en waarom.
 
 3. Voeg aan CLAUDE.md (maak het aan als het niet bestaat) een sectie "Basis-skills" toe met deze regels, aangepast aan wat dit project doet:
@@ -28,6 +30,8 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - Playwright: test elke wijziging aan een web-app of pagina in een echte browser en bekijk het resultaat voor je zegt dat het werkt.
    - Humanizer: haal elke tekst voor mensen (README, documentatie, berichten, UI-teksten) door Humanizer voor je hem oplevert.
    - obsidian-skills: notities voor mijn Obsidian-vault schrijf je in Obsidian-flavored Markdown (wikilinks, callouts, properties); gebruik Bases en Canvas waar dat past.
+   - claude-obsidian: gebruik het wanneer onderzoek, artikels of beslissingen van dit project in mijn Obsidian-vault moeten landen: gelinkte notities met bronnen, en af en toe de health check (dode links, wezen). Schrijf nooit in mappen die gesynchroniseerd of overschreven worden.
+   - archify: maak een diagram bij de start van het project of van een grote wijziging (plan of architectuur), en met `archify-pr` bij het voorbereiden van een PR met een grote diff.
    - find-skills: als een taak om een vaardigheid vraagt die het project nog niet heeft, zoek dan eerst met find-skills (skills.sh en `npx skills find`) naar een bestaande skill. Toon mij de beste opties met installaties en GitHub-sterren, en installeer niets zonder mijn ja.
    - skill-creator: als een werkwijze in dit project voor de tweede keer terugkomt, stel voor er een skill van te maken.
    - claude-code-setup: draai de automation-recommender nu één keer en opnieuw als het project sterk verandert.

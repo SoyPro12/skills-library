@@ -11,11 +11,13 @@ Nieuwe projecten zet je op met [setup-prompt.md](setup-prompt.md).
 | skill-creator | 207.857 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Werkwijzen uit een project snel omzetten in een eigen skill | ja |
 | agent-skills | 124.647 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Productie-engineering skills: specs, TDD, code review, debuggen | ja |
 | claude-mem (mem-search) | 122.838 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Geheugen over sessies heen, doorzoekbaar met mem-search | ja |
+| archify | 109.849 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Diagram van hoe een project in elkaar zit en van wat een PR verandert, los van de stack | ja |
 | Humanizer | 80.444 | [blader/humanizer](https://github.com/blader/humanizer) | Teksten, README's en berichten minder AI-achtig laten klinken | ja |
 | obsidian-skills (incl. obsidian-markdown) | 58.689 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven | ja |
 | find-skills | 43.600 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Elk project kan zelf een skill zoeken en voorstellen wanneer een taak er een nodig heeft, via `npx skills` en skills.sh | ja |
 | Playwright | 41.001 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Elke web-app of pagina in een echte browser testen en bekijken | ja |
 | planning-with-files | 28.560 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning en voortgang van lange taken in bestanden bijhouden | ja |
+| claude-obsidian | 17.138 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Houdt de Obsidian-vault van een project bij als gelinkte kennisbank met bronnen en een health check, naast obsidian-skills (die alleen het formaat regelt) | ja |
 | claude-code-setup |  | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Bekijkt een project en beveelt hooks, skills en MCP-servers aan | ja |
 
 ## Kandidaten, eerst bevestigen

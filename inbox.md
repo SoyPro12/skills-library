@@ -21,6 +21,8 @@ Wekelijkse scan. Bronnen: GitHub-zoekopdrachten (topics claude-code, claude-skil
 
 ### Voorstel voor de basislijst
 
+Goedgekeurd door Jonas op 2026-12-14: archify en claude-obsidian staan nu in `baseline.md`, `setup-prompt.md` en `catalog.md`.
+
 | Naam | Sterren | Waarom in elk project | Installatie (uit de README) | Wanneer gebruiken |
 |---|---:|---|---|---|
 | archify | 109.849 | Elk project heeft baat bij een diagram van hoe het in elkaar zit en wat een PR verandert, los van de stack; 200K+ installaties. | `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --global --copy --yes` | Bij de start van een project of een grote wijziging (diagram van plan of architectuur) en bij het voorbereiden van een PR met een grote diff (`archify-pr`). |
