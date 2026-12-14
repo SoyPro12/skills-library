@@ -83,7 +83,7 @@ Mijn vault staat op mijn laptop in `C:\Users\jonas\Obsidian Vault`. Dit project 
 
 7. Zoek de vault. Gebruik `C:\Users\jonas\Obsidian Vault` (in WSL: `/mnt/c/Users/jonas/Obsidian Vault`). Bestaat die map niet, of draai je in een cloud-sessie zonder toegang tot mijn laptop, vraag mij dan waar de vault staat en ga door met de rest; sla de stappen die de vault nodig hebben over en meld dat aan het einde.
 
-8. Bekijk eerst hoe de vault in elkaar zit (mappen, bestaande projectnotities, properties die ik gebruik) en volg dat. Is er al een map voor projecten (bv. `Projecten/` of `Projects/`), zet dit project daar. Zo niet, maak `Projecten/<Projectnaam>/`. Verplaats of hernoem nooit mijn bestaande notities.
+8. Bekijk eerst hoe de vault in elkaar zit (mappen, bestaande projectnotities, properties die ik gebruik) en volg dat. Elk project krijgt zijn eigen map onder `Projecten/` in deze ene vault: `Projecten/<Projectnaam>/`. Maak `Projecten/` aan als die nog niet bestaat. Verplaats of hernoem nooit mijn bestaande notities.
 
 9. Maak in die projectmap deze notities aan, in Obsidian-flavored Markdown (obsidian-skills) met properties bovenaan (`type`, `project`, `status`, `repo`, `bijgewerkt`):
    - `<Projectnaam>.md`: de hub. Doel, stack, repo-link, huidige status, belangrijkste open punten, en wikilinks naar de andere notities.
