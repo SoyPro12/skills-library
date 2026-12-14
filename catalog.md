@@ -14,6 +14,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 ## Design, UI en animatie
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
+| shadcn | 130.567 | skill in [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Officiële shadcn/ui-skill: componenten toevoegen, CLI, theming en registry correct gebruiken. Alleen voor projecten met een `components.json`; installeren met `npx skills add shadcn/ui --skill shadcn --agent claude-code --copy -y` |
 | tasteskill | 129.054 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Geeft agents "smaak": art direction en referentiebeelden |
 | Impeccable | 126.263 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Designvocabulaire om een agent te sturen en te laten reviewen |
 | React Bits | 54.210 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | Grote bibliotheek van geanimeerde React/Next.js componenten |

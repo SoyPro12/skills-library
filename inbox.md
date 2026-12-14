@@ -19,6 +19,8 @@ Wekelijkse scan. Bronnen: GitHub-zoekopdrachten (topics claude-code, claude-skil
 | claude-obsidian | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 17.138 | – | Claude Code-plugin die bronnen in je Obsidian-vault leest, gelinkte notities met bronnen schrijft en een health check doet (dode links, wezen). | **KitchenAid**: de Obsidian-vault met ideeën en planning; kan een bestaande vault overnemen zonder notities te verplaatsen. Let op `Repo notes (read-only)/`. Zie de basislijst hieronder. |
 | claudian | [YishenTu/claudian](https://github.com/YishenTu/claudian) | 16.273 | – | Obsidian-plugin die Claude Code (en andere agents) in de vault zelf laat werken. | **KitchenAid**: ideeën en planning in de vault bewerken zonder terminal; installeer je in Obsidian, niet per project. |
 
+Geïnstalleerd in KitchenAid op 2026-12-14 (vraag van Jonas): shadcn staat nu in `catalog.md`. Niet in de basislijst, want de skill is stack-specifiek. In KitchenAid zijn nog geen shadcn-componenten geïnstalleerd, dus de skill helpt daar pas vanaf de eerste `shadcn add`.
+
 ### Voorstel voor de basislijst
 
 Goedgekeurd door Jonas op 2026-12-14: archify en claude-obsidian staan nu in `baseline.md`, `setup-prompt.md` en `catalog.md`.
