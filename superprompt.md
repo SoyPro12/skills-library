@@ -1,0 +1,114 @@
+# Superprompt voor nieuwe projecten
+
+Eén prompt om een nieuw project in één keer op te zetten. Plak hem in de eerste sessie van het project (Claude Code, in de map van het project, op Jonas' laptop). Hij doet drie dingen:
+
+1. **Werkinstructies voor Fable 5.2** uit [fable-prompt.md](fable-prompt.md), letterlijk overgenomen en ook in `CLAUDE.md` gezet.
+2. **Basis-skills** uit [setup-prompt.md](setup-prompt.md) (stap 1 tot 3 van die prompt, letterlijk): installeren op projectniveau en gebruiksregels in `CLAUDE.md`. superpowers staat er bewust niet in.
+3. **Obsidian-vault bijhouden**: een projectmap in `C:\Users\jonas\Obsidian Vault` met hub, beslissingen, logboek en architectuur, gekoppeld via [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian), en vaste regels in `CLAUDE.md` zodat elke sessie de vault bijwerkt.
+
+Wil je enkel één deel, gebruik dan [setup-prompt.md](setup-prompt.md) of [fable-prompt.md](fable-prompt.md) apart.
+
+## Gelijk houden met de bronnen
+
+Deel 1 en 2 zijn kopieën. **Wijzigt [setup-prompt.md](setup-prompt.md) of [fable-prompt.md](fable-prompt.md), werk deze superprompt dan in dezelfde PR mee bij**: het Fable-blok in deel 1 moet letterlijk gelijk zijn aan dat in fable-prompt.md, en stap 3 tot 5 hier moeten gelijk zijn aan stap 1 tot 3 van setup-prompt.md. Zet daarna de datums hieronder op vandaag.
+
+- Gelijk met setup-prompt.md van: 2026-12-14
+- Gelijk met fable-prompt.md van: 2026-12-12
+- Laatst bijgewerkt: 2026-12-14
+
+## Over claude-obsidian op Windows
+
+claude-obsidian schrijft alleen in de vault vanuit WSL, Linux of macOS. Op gewoon Windows kan het lezen, zoeken en de health check draaien, maar weigert het te schrijven. De prompt vangt dat op: zonder WSL schrijft Claude de notities rechtstreeks als Obsidian-Markdown. Cloud-sessies zonder toegang tot de laptop zetten hun updates in `vault-updates/` in de repo, en de volgende sessie op de laptop verwerkt ze.
+
+## Prompt
+
+```
+Zet dit nieuwe project volledig op (Jonas, antwoord in het Nederlands). Er zijn drie delen: mijn werkinstructies voor Fable 5.2, mijn basis-skills, en een Obsidian-vault die het project altijd up to date houdt. Werk alle delen af zonder tussendoor te stoppen, behalve waar ik hieronder om mijn ja vraag.
+
+DEEL 1: WERKINSTRUCTIES (FABLE 5.2)
+
+1. Volg vanaf nu deze instructies, letterlijk zoals ze hier staan:
+
+Instructions for Fable 5.2:
+Fable 5.2
+-Effort lv High
+-Every thread that runs on Fable 5.2 gets effort level high: start each new Fable thread with effort high, and if a Fable thread is running at a lower level, switch it to high before it does any work
+-Before you say it's done, run the tests and show me the output. If something is missing or broken, tell me instead of working around it
+-Please avoid stopping while you still owe work the user asked for. Be persistent and do not stop unless needed. While status notes are welcome, as is clarifying with the user on open decisions, carry on with work that does not depend on the user's answer without unnecessary stops
+-From claude.md and other rule files, start fresh in strict rules/strict style rules/"think less" lines
+-This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it. Disregard this for minimal changes
+-I let you decide when to delegate
+-Before you start, say in a line what you're about to do; brief updates while you work help the user follow along. Close with a short recap that stands on its own (what you found, what you did, and what's next), so a reader who only sees the last message has the full picture
+
+2. Zet het blok hierboven letterlijk in CLAUDE.md (maak het aan als het niet bestaat), in een sectie "Werkinstructies (Fable 5.2)", zodat elke volgende sessie het ook volgt. Pas de tekst niet aan.
+
+DEEL 2: BASIS-SKILLS
+
+Installeer mijn basis-skills op projectniveau, zodat ze in de repo vastliggen en elke sessie ze heeft, en zorg dat het project ze ook echt gebruikt.
+
+3. Controleer eerst wat er al is: `claude plugin list`, `claude mcp list`, `npx skills list` en een bestaande CLAUDE.md. Sla over wat al geïnstalleerd is. Bekijk bij twijfel de README van de repo voor het actuele installatiecommando; die gaat voor op wat hieronder staat.
+
+4. Installeer (scope project, zodat het in .claude/settings.json en .mcp.json terechtkomt):
+   - skill-creator: `claude plugin install skill-creator@claude-plugins-official --scope project`
+   - claude-code-setup: `claude plugin install claude-code-setup@claude-plugins-official --scope project`
+   - agent-skills: `claude plugin marketplace add addyosmani/agent-skills --scope project` en dan `claude plugin install agent-skills@addy-agent-skills --scope project`
+   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf.
+   - Humanizer: `claude plugin marketplace add blader/humanizer --scope project` en dan `claude plugin install humanizer@humanizer --scope project`
+   - obsidian-skills: `claude plugin marketplace add obsidianmd/obsidian-skills --scope project` en dan `claude plugin install obsidian@obsidian-skills --scope project`
+   - planning-with-files: `claude plugin marketplace add OthmanAdi/planning-with-files --scope project` en dan `claude plugin install planning-with-files@planning-with-files --scope project`
+   - Playwright MCP: `claude mcp add playwright --scope project -- npx @playwright/mcp@latest`
+   - find-skills: `npx skills add vercel-labs/skills --skill find-skills -a claude-code -y` (installeert standaard in het project; vraagt Node.js 22.20 of nieuwer)
+   - archify: `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --copy --yes` (zonder `--global`, zodat het in het project terechtkomt)
+   - claude-obsidian: `claude plugin marketplace add AgriciDaniel/claude-obsidian --scope project` en dan `claude plugin install claude-obsidian@agricidaniel-claude-obsidian --scope project` (vraagt Python 3.11 of nieuwer)
+   Lukt een installatie niet, ga dan door met de rest en meld aan het einde wat mislukte en waarom.
+
+5. Voeg aan CLAUDE.md (maak het aan als het niet bestaat) een sectie "Basis-skills" toe met deze regels, aangepast aan wat dit project doet:
+   - planning-with-files: gebruik bij elke taak van meer dan een paar stappen; hou plan, bevindingen en voortgang bij in bestanden in plaats van alleen in de chat.
+   - agent-skills: volg deze skills bij het bouwen: eerst een korte spec, test-driven werken, en een code review voor je iets als klaar meldt.
+   - claude-mem / mem-search: zoek bij de start van een taak in het geheugen naar eerdere beslissingen en werk over dit onderwerp; herhaal geen werk dat al gedaan is.
+   - Playwright: test elke wijziging aan een web-app of pagina in een echte browser en bekijk het resultaat voor je zegt dat het werkt.
+   - Humanizer: haal elke tekst voor mensen (README, documentatie, berichten, UI-teksten) door Humanizer voor je hem oplevert.
+   - obsidian-skills: notities voor mijn Obsidian-vault schrijf je in Obsidian-flavored Markdown (wikilinks, callouts, properties); gebruik Bases en Canvas waar dat past.
+   - claude-obsidian: gebruik het wanneer onderzoek, artikels of beslissingen van dit project in mijn Obsidian-vault moeten landen: gelinkte notities met bronnen, en af en toe de health check (dode links, wezen). Schrijf nooit in mappen die gesynchroniseerd of overschreven worden.
+   - archify: maak een diagram bij de start van het project of van een grote wijziging (plan of architectuur), en met `archify-pr` bij het voorbereiden van een PR met een grote diff.
+   - find-skills: als een taak om een vaardigheid vraagt die het project nog niet heeft, zoek dan eerst met find-skills (skills.sh en `npx skills find`) naar een bestaande skill. Toon mij de beste opties met installaties en GitHub-sterren, en installeer niets zonder mijn ja.
+   - skill-creator: als een werkwijze in dit project voor de tweede keer terugkomt, stel voor er een skill van te maken.
+   - claude-code-setup: draai de automation-recommender nu één keer en opnieuw als het project sterk verandert.
+
+6. Wacht nog met de automation-recommender en de commit; die komen helemaal op het einde.
+
+DEEL 3: OBSIDIAN-VAULT
+
+Mijn vault staat op mijn laptop in `C:\Users\jonas\Obsidian Vault`. Dit project moet zijn kennis daar altijd up to date houden: wat het project is, wat er gebeurd is, welke beslissingen er vielen en waarom.
+
+7. Zoek de vault. Gebruik `C:\Users\jonas\Obsidian Vault` (in WSL: `/mnt/c/Users/jonas/Obsidian Vault`). Bestaat die map niet, of draai je in een cloud-sessie zonder toegang tot mijn laptop, vraag mij dan waar de vault staat en ga door met de rest; sla de stappen die de vault nodig hebben over en meld dat aan het einde.
+
+8. Bekijk eerst hoe de vault in elkaar zit (mappen, bestaande projectnotities, properties die ik gebruik) en volg dat. Is er al een map voor projecten (bv. `Projecten/` of `Projects/`), zet dit project daar. Zo niet, maak `Projecten/<Projectnaam>/`. Verplaats of hernoem nooit mijn bestaande notities.
+
+9. Maak in die projectmap deze notities aan, in Obsidian-flavored Markdown (obsidian-skills) met properties bovenaan (`type`, `project`, `status`, `repo`, `bijgewerkt`):
+   - `<Projectnaam>.md`: de hub. Doel, stack, repo-link, huidige status, belangrijkste open punten, en wikilinks naar de andere notities.
+   - `Beslissingen.md`: een log van beslissingen, nieuwste bovenaan. Per beslissing: datum, wat, waarom, en welke opties afvielen.
+   - `Logboek.md`: per werksessie of afgewerkte taak een korte ingang met datum, wat er gedaan is, en links naar PR's of commits.
+   - `Architectuur.md`: hoe het project gebouwd is, met het archify-diagram erin zodra dat er is.
+   Vul ze meteen met wat je nu over het project weet (README, code, deze setup).
+
+10. Koppel claude-obsidian aan de vault:
+   - Zet het pad van de vault in `.claude/settings.local.json` onder `env` als `CLAUDE_OBSIDIAN_VAULT` (lokaal pad, niet committen; zet `.claude/settings.local.json` in `.gitignore` als dat nog niet zo is).
+   - Draai `/claude-obsidian:wiki` (of `doctor`) om te controleren dat de vault gevonden wordt. Stelt het voor om de vault te adopteren, toon mij dan het plan en voer het pas uit na mijn ja: het raakt mijn hele vault, niet enkel deze projectmap.
+   - Let op: op gewoon Windows kan claude-obsidian alleen lezen (zoeken, wiki-query, wiki-lint). Schrijven met claude-obsidian (save, wiki-ingest) vraagt WSL. Zonder WSL schrijf je de notities rechtstreeks als Markdown-bestanden in de projectmap; dat is goed genoeg. Vertel mij aan het einde welke van de twee je gebruikt.
+
+11. Voeg aan CLAUDE.md een sectie "Obsidian-vault bijhouden" toe met deze regels (vul de echte paden in):
+   - De projectnotities staan in `<pad naar projectmap in de vault>`. Lees bij de start van elke taak de hub en de laatste ingangen van `Logboek.md` en `Beslissingen.md`, zodat je weet waar het project staat.
+   - Werk de vault bij in dezelfde sessie, zonder het te vragen, telkens als: een taak af is, een PR geopend of gemerged is, er een beslissing valt, of de architectuur verandert. Dit is mijn vaste opdracht om op te slaan; je hoeft niet per keer toestemming te vragen. Concreet: een ingang in `Logboek.md`, een ingang in `Beslissingen.md` als er iets beslist is, de status en open punten in de hub, en `Architectuur.md` bij een structurele wijziging. Zet `bijgewerkt` in de properties op vandaag.
+   - Gebruik daarvoor claude-obsidian waar het kan (`/claude-obsidian:save` voor een beslissing of inzicht, `/claude-obsidian:wiki-ingest` voor bronnen en onderzoek, `/claude-obsidian:wiki-query` om eerst te kijken wat de vault al weet). Kan het niet schrijven (gewoon Windows), schrijf dan rechtstreeks Markdown volgens obsidian-skills.
+   - Bereik je de vault niet (cloud-sessie, ander toestel), schrijf de update dan als `vault-updates/JJJJ-MM-DD-<onderwerp>.md` in de repo en commit hem mee. De eerstvolgende sessie op mijn laptop verwerkt alles in `vault-updates/` in de vault en verwijdert die bestanden daarna.
+   - Schrijf alleen in de projectmap van dit project. Raak `.obsidian/` en mijn andere notities niet aan. Heb ik een notitie zelf aangepast, vul dan aan en overschrijf mijn tekst niet.
+   - Draai `/claude-obsidian:wiki-lint` op de projectmap bij elke mijlpaal (of minstens om de paar weken) en herstel dode links en wezen in de projectmap.
+   - Een taak is pas af als de vault bijgewerkt is.
+
+AFSLUITEN
+
+12. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
+
+13. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, de toegevoegde CLAUDE.md-secties, waar de projectmap in de vault staat en of claude-obsidian daar kan schrijven. Zet ook een eerste ingang in `Logboek.md` over deze setup. Commit .claude/settings.json, .mcp.json, .gitignore en CLAUDE.md met de boodschap "Project opzetten: basis-skills, Fable-instructies en Obsidian-vault".
+```

@@ -30,4 +30,4 @@ Deze passen misschien in de basislijst, maar het juiste repo is nog niet bevesti
 ## Hoe deze lijst bijgewerkt wordt
 - De wekelijkse scan stelt nieuwe basis-kandidaten voor in `inbox.md`, onder "Voorstel voor de basislijst", met het installatiecommando en wanneer je het gebruikt. Criterium: algemeen bruikbaar in elk project (niet stack- of domeinspecifiek), of nuttig voor Obsidian.
 - De scan werkt elke week de sterren in deze lijst bij, maar voegt zelf niets toe of verwijdert niets.
-- Wat Jonas goedkeurt, komt in de tabel "Basis" (en in catalog.md), op de juiste plaats volgens sterren. Werk dan ook [setup-prompt.md](setup-prompt.md) bij: een regel in stap 2 (installeren) en een regel in stap 3 (wanneer gebruiken), en zet de datum bovenaan op vandaag.
+- Wat Jonas goedkeurt, komt in de tabel "Basis" (en in catalog.md), op de juiste plaats volgens sterren. Werk dan ook [setup-prompt.md](setup-prompt.md) bij: een regel in stap 2 (installeren) en een regel in stap 3 (wanneer gebruiken), en zet de datum bovenaan op vandaag. Neem dezelfde regels over in [superprompt.md](superprompt.md) (stap 4 en 5).

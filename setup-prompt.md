@@ -4,6 +4,8 @@ Plak de prompt hieronder in de eerste sessie van een nieuw project (Claude Code,
 
 Laatst bijgewerkt: 2026-12-14. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
 
+Stap 1 tot 3 staan ook letterlijk in [superprompt.md](superprompt.md) (daar stap 3 tot 5). Pas je hier iets aan, doe dat daar ook en zet de datum "Gelijk met setup-prompt.md" in superprompt.md op vandaag.
+
 ```
 Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). Installeer ze op projectniveau, zodat ze in de repo vastliggen en elke sessie ze heeft, en zorg dat het project ze ook echt gebruikt.
 
