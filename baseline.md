@@ -1,21 +1,21 @@
 # Basislijst
 
-Skills en repo's die in elk project van Jonas thuishoren, los van de stack. Jonas werkt met Obsidian, dus Obsidian-skills horen erbij. Gesorteerd van meeste naar minste GitHub-sterren. Momentopname van 2026-12-10; de wekelijkse scan werkt de sterren bij.
+Skills en repo's die in elk project van Jonas thuishoren, los van de stack. Jonas werkt met Obsidian, dus Obsidian-skills horen erbij. Gesorteerd van meeste naar minste GitHub-sterren. Momentopname van 2026-12-14; de wekelijkse scan werkt de sterren bij.
 
 Nieuwe projecten zet je op met [setup-prompt.md](setup-prompt.md).
 
 ## Basis
 | Naam | ★ Stars | Repo | Waarom in elk project | In setup-prompt |
 |---|---:|---|---|:---:|
-| superpowers | 335.751 | [obra/superpowers](https://github.com/obra/superpowers) | Vaste ontwikkelmethode: brainstormen, plannen, testen en reviewen in elk project | nee (Jonas' keuze) |
-| skill-creator | 206.557 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Werkwijzen uit een project snel omzetten in een eigen skill | ja |
-| agent-skills | 123.882 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Productie-engineering skills: specs, TDD, code review, debuggen | ja |
-| claude-mem (mem-search) | 122.445 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Geheugen over sessies heen, doorzoekbaar met mem-search | ja |
-| Humanizer | 79.025 | [blader/humanizer](https://github.com/blader/humanizer) | Teksten, README's en berichten minder AI-achtig laten klinken | ja |
-| obsidian-skills (incl. obsidian-markdown) | 57.781 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven | ja |
-| find-skills | 43.200 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Elk project kan zelf een skill zoeken en voorstellen wanneer een taak er een nodig heeft, via `npx skills` en skills.sh | ja |
-| Playwright | 40.863 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Elke web-app of pagina in een echte browser testen en bekijken | ja |
-| planning-with-files | 28.464 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning en voortgang van lange taken in bestanden bijhouden | ja |
+| superpowers | 337.480 | [obra/superpowers](https://github.com/obra/superpowers) | Vaste ontwikkelmethode: brainstormen, plannen, testen en reviewen in elk project | nee (Jonas' keuze) |
+| skill-creator | 207.857 | skill in [anthropics/skills](https://github.com/anthropics/skills) | Werkwijzen uit een project snel omzetten in een eigen skill | ja |
+| agent-skills | 124.647 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Productie-engineering skills: specs, TDD, code review, debuggen | ja |
+| claude-mem (mem-search) | 122.838 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Geheugen over sessies heen, doorzoekbaar met mem-search | ja |
+| Humanizer | 80.444 | [blader/humanizer](https://github.com/blader/humanizer) | Teksten, README's en berichten minder AI-achtig laten klinken | ja |
+| obsidian-skills (incl. obsidian-markdown) | 58.689 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven | ja |
+| find-skills | 43.600 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Elk project kan zelf een skill zoeken en voorstellen wanneer een taak er een nodig heeft, via `npx skills` en skills.sh | ja |
+| Playwright | 41.001 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Elke web-app of pagina in een echte browser testen en bekijken | ja |
+| planning-with-files | 28.560 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning en voortgang van lange taken in bestanden bijhouden | ja |
 | claude-code-setup |  | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Bekijkt een project en beveelt hooks, skills en MCP-servers aan | ja |
 
 ## Kandidaten, eerst bevestigen
@@ -23,7 +23,7 @@ Deze passen misschien in de basislijst, maar het juiste repo is nog niet bevesti
 
 | Naam | ★ Stars | Repo (gok) | Waarom misschien basis |
 |---|---:|---|---|
-| obsidian-templates | 5.445 | [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) | Vaste notitie-templates in Obsidian |
+| obsidian-templates | 5.447 | [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) | Vaste notitie-templates in Obsidian |
 
 ## Hoe deze lijst bijgewerkt wordt
 - De wekelijkse scan stelt nieuwe basis-kandidaten voor in `inbox.md`, onder "Voorstel voor de basislijst", met het installatiecommando en wanneer je het gebruikt. Criterium: algemeen bruikbaar in elk project (niet stack- of domeinspecifiek), of nuttig voor Obsidian.
