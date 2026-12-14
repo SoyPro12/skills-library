@@ -4,6 +4,8 @@ Werkinstructies voor threads die op Fable 5.2 draaien. Plak de prompt hieronder 
 
 Bewaard op 2026-12-12. De tekst staat er letterlijk zoals Jonas hem gaf, plus één regel (de tweede) die ervoor zorgt dat elke thread op Fable effort high krijgt.
 
+De prompt staat ook letterlijk in [superprompt.md](superprompt.md) (deel 1). Pas je hem hier aan, doe dat daar ook en zet de datum "Gelijk met fable-prompt.md" in superprompt.md op vandaag.
+
 ## Prompt
 
 ```
