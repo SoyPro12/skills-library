@@ -12,9 +12,9 @@ Wil je enkel één deel, gebruik dan [setup-prompt.md](setup-prompt.md) of [fabl
 
 Deel 1 en 2 zijn kopieën. **Wijzigt [setup-prompt.md](setup-prompt.md) of [fable-prompt.md](fable-prompt.md), werk deze superprompt dan in dezelfde PR mee bij**: het Fable-blok in deel 1 moet letterlijk gelijk zijn aan dat in fable-prompt.md, en stap 3 tot 5 hier moeten gelijk zijn aan stap 1 tot 3 van setup-prompt.md. Zet daarna de datums hieronder op vandaag.
 
-- Gelijk met setup-prompt.md van: 2026-12-14
+- Gelijk met setup-prompt.md van: 2026-12-22
 - Gelijk met fable-prompt.md van: 2026-12-12
-- Laatst bijgewerkt: 2026-12-14
+- Laatst bijgewerkt: 2026-12-22
 
 ## Over claude-obsidian op Windows
 
@@ -60,6 +60,7 @@ Installeer mijn basis-skills op projectniveau, zodat ze in de repo vastliggen en
    - find-skills: `npx skills add vercel-labs/skills --skill find-skills -a claude-code -y` (installeert standaard in het project; vraagt Node.js 22.20 of nieuwer)
    - archify: `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --copy --yes` (zonder `--global`, zodat het in het project terechtkomt)
    - claude-obsidian: `claude plugin marketplace add AgriciDaniel/claude-obsidian --scope project` en dan `claude plugin install claude-obsidian@agricidaniel-claude-obsidian --scope project` (vraagt Python 3.11 of nieuwer)
+   - Context7: `claude plugin marketplace add upstash/context7 --scope project` en dan `claude plugin install context7@context7-marketplace --scope project`. Aanmelden doe ik zelf, één keer per toestel: vraag mij om Claude Code te herstarten, `/mcp` te openen en Context7 te kiezen. Zet nooit een API-sleutel in de repo.
    Lukt een installatie niet, ga dan door met de rest en meld aan het einde wat mislukte en waarom.
 
 5. Voeg aan CLAUDE.md (maak het aan als het niet bestaat) een sectie "Basis-skills" toe met deze regels, aangepast aan wat dit project doet:
@@ -67,6 +68,7 @@ Installeer mijn basis-skills op projectniveau, zodat ze in de repo vastliggen en
    - agent-skills: volg deze skills bij het bouwen: eerst een korte spec, test-driven werken, en een code review voor je iets als klaar meldt.
    - claude-mem / mem-search: zoek bij de start van een taak in het geheugen naar eerdere beslissingen en werk over dit onderwerp; herhaal geen werk dat al gedaan is.
    - Playwright: test elke wijziging aan een web-app of pagina in een echte browser en bekijk het resultaat voor je zegt dat het werkt.
+   - Context7: zoek de actuele documentatie op voor je code schrijft of een fout zoekt in code die een externe library, framework of SDK gebruikt, en altijd bij een API die sinds je training veranderd kan zijn. Vermeld de versie die dit project gebruikt.
    - Humanizer: haal elke tekst voor mensen (README, documentatie, berichten, UI-teksten) door Humanizer voor je hem oplevert.
    - obsidian-skills: notities voor mijn Obsidian-vault schrijf je in Obsidian-flavored Markdown (wikilinks, callouts, properties); gebruik Bases en Canvas waar dat past.
    - claude-obsidian: gebruik het wanneer onderzoek, artikels of beslissingen van dit project in mijn Obsidian-vault moeten landen: gelinkte notities met bronnen, en af en toe de health check (dode links, wezen). Schrijf nooit in mappen die gesynchroniseerd of overschreven worden.

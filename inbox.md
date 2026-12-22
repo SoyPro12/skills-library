@@ -53,6 +53,8 @@ Overgeslagen: alles wat al in catalog.md of de inbox staat, `emilkowalski/skills
 
 ### Voorstel voor de basislijst
 
+Goedgekeurd door Jonas op 2026-12-22: Context7 staat nu in `baseline.md`, `setup-prompt.md`, `superprompt.md` en `catalog.md`. Geïnstalleerd als plugin op projectniveau in plaats van met `npx ctx7 setup --claude`, omdat dat commando standaard globaal installeert en een API-sleutel aanmaakt.
+
 | Naam | Sterren | Waarom in elk project | Installatie (uit de README) | Wanneer gebruiken |
 |---|---:|---|---|---|
 | Context7 | 66.663 | Elk project dat code schrijft tegen een library, framework of SDK krijgt de documentatie van de gebruikte versie in plaats van verouderde kennis uit de training. Jonas gebruikt het al in twee projecten en KitchenAid vraagt erom. Minder nuttig voor research-agent (PowerShell) en voor Unreal-C++. | `npx ctx7 setup --claude` (logt in met OAuth, maakt een API-sleutel aan en installeert de skill; kies "CLI + Skills" of "MCP") | Voor je code schrijft of een fout zoekt in code die een externe library, framework of SDK gebruikt, en altijd bij een API die sinds de training veranderd kan zijn. |
