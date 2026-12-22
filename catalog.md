@@ -65,6 +65,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | understand | 97.221 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Code omzetten naar een interactieve kennisgraaf |
 | last30days | 86.279 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Onderzoekt een onderwerp over Reddit, X, enz. van de laatste 30 dagen |
 | Headroom | 82.400 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Comprimeert tool-output en context, minder tokens |
+| Context7 | 66.797 | [upstash/context7](https://github.com/upstash/context7) | Haalt actuele documentatie en codevoorbeelden van libraries op, per versie |
 | craft anything | 54.518 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | Begrijpen hoe software werkt en zelf nabouwen |
 | Claude-code-setup | 50.327 | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Beveelt automatiseringen voor Claude Code aan |
 | find-skills | 44.485 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Zoekt en installeert skills voor een taak via `npx skills` en skills.sh |

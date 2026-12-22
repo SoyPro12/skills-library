@@ -13,6 +13,7 @@ Nieuwe projecten zet je op met [setup-prompt.md](setup-prompt.md).
 | claude-mem (mem-search) | 123.638 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Geheugen over sessies heen, doorzoekbaar met mem-search | ja |
 | archify | 112.818 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Diagram van hoe een project in elkaar zit en van wat een PR verandert, los van de stack | ja |
 | Humanizer | 83.004 | [blader/humanizer](https://github.com/blader/humanizer) | Teksten, README's en berichten minder AI-achtig laten klinken | ja |
+| Context7 | 66.797 | [upstash/context7](https://github.com/upstash/context7) | Actuele documentatie van de gebruikte library-versie in plaats van verouderde kennis uit de training | ja |
 | obsidian-skills (incl. obsidian-markdown) | 59.474 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven | ja |
 | claude-code-setup | 50.327 | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Bekijkt een project en beveelt hooks, skills en MCP-servers aan | ja |
 | find-skills | 44.485 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Elk project kan zelf een skill zoeken en voorstellen wanneer een taak er een nodig heeft, via `npx skills` en skills.sh | ja |
