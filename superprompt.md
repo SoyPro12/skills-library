@@ -4,7 +4,7 @@ Eén prompt om een nieuw project in één keer op te zetten. Plak hem in de eers
 
 1. **Werkinstructies voor Fable 5.2** uit [fable-prompt.md](fable-prompt.md), letterlijk overgenomen en ook in `CLAUDE.md` gezet.
 2. **Basis-skills** uit [setup-prompt.md](setup-prompt.md) (stap 1 tot 3 van die prompt, letterlijk): installeren op projectniveau en gebruiksregels in `CLAUDE.md`. superpowers staat er bewust niet in.
-3. **Obsidian-vault bijhouden**: een projectmap in `C:\Users\jonas\Obsidian Vault` met hub, beslissingen, logboek en architectuur, gekoppeld via [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian), en vaste regels in `CLAUDE.md` zodat elke sessie de vault bijwerkt.
+3. **Obsidian-vault bijhouden**: een projectmap in `C:\Users\jonas\Obsidian Vault\Obsidian Vault` met hub, beslissingen, logboek en architectuur, gekoppeld via [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian), en vaste regels in `CLAUDE.md` zodat elke sessie de vault bijwerkt.
 
 Wil je enkel één deel, gebruik dan [setup-prompt.md](setup-prompt.md) of [fable-prompt.md](fable-prompt.md) apart.
 
@@ -81,11 +81,11 @@ Installeer mijn basis-skills op projectniveau, zodat ze in de repo vastliggen en
 
 DEEL 3: OBSIDIAN-VAULT
 
-Mijn vault staat op mijn laptop in `C:\Users\jonas\Obsidian Vault`. Dit project moet zijn kennis daar altijd up to date houden: wat het project is, wat er gebeurd is, welke beslissingen er vielen en waarom.
+Mijn vault staat op mijn laptop in `C:\Users\jonas\Obsidian Vault\Obsidian Vault`. Dit project moet zijn kennis daar altijd up to date houden: wat het project is, wat er gebeurd is, welke beslissingen er vielen en waarom.
 
-7. Zoek de vault. Gebruik `C:\Users\jonas\Obsidian Vault` (in WSL: `/mnt/c/Users/jonas/Obsidian Vault`). Bestaat die map niet, of draai je in een cloud-sessie zonder toegang tot mijn laptop, vraag mij dan waar de vault staat en ga door met de rest; sla de stappen die de vault nodig hebben over en meld dat aan het einde.
+7. Zoek de vault. Gebruik `C:\Users\jonas\Obsidian Vault\Obsidian Vault` (in WSL: `/mnt/c/Users/jonas/Obsidian Vault/Obsidian Vault`). De buitenste map `C:\Users\jonas\Obsidian Vault` is niet de vault zelf: de echte vault is de map met `.obsidian` erin. Bestaat die map niet, of draai je in een cloud-sessie zonder toegang tot mijn laptop, vraag mij dan waar de vault staat en ga door met de rest; sla de stappen die de vault nodig hebben over en meld dat aan het einde.
 
-8. Bekijk eerst hoe de vault in elkaar zit (mappen, bestaande projectnotities, properties die ik gebruik) en volg dat. Elk project krijgt zijn eigen map onder `Projecten/` in deze ene vault: `Projecten/<Projectnaam>/`. Maak `Projecten/` aan als die nog niet bestaat. Verplaats of hernoem nooit mijn bestaande notities.
+8. Bekijk eerst hoe de vault in elkaar zit (mappen, bestaande projectnotities, properties die ik gebruik) en volg dat. Elk project krijgt zijn eigen map, rechtstreeks in de hoofdmap van deze ene vault: `<Projectnaam>/` (zoals `Kitchen App/` en `Research Agent/`). Staat er al een map voor dit project, eventueel onder een iets andere naam, gebruik die dan. Maak geen `Projecten/` aan. Verplaats of hernoem nooit mijn bestaande notities.
 
 9. Maak in die projectmap deze notities aan, in Obsidian-flavored Markdown (obsidian-skills) met properties bovenaan (`type`, `project`, `status`, `repo`, `bijgewerkt`):
    - `<Projectnaam>.md`: de hub. Doel, stack, repo-link, huidige status, belangrijkste open punten, en wikilinks naar de andere notities.
