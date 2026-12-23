@@ -11,7 +11,6 @@ Elk project van Jonas volgt [superprompt.md](superprompt.md). Komt er iets bij i
 | Voedselverspilling zorgcentrum | SoyPro12/voedselverspilling-zorgcentrum | Voedselverspilling Zorgcentrum | 2026-12-24 (PR) |
 | Game (Robot Roguelite) | SoyPro12/curly-octo-sniffle | Game | 2026-12-24 (PR) |
 | Wifi checker | SoyPro12/wifi-checker | Wifi checker | 2026-12-24 |
-| PC Checker | nog geen repo | | wacht op Jonas |
 
 Privéprojecten die nog niet openbaar genoemd zijn, staan niet in deze tabel maar in het projectgeheugen van Skills.
 
