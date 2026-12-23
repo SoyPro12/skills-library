@@ -2,7 +2,7 @@
 
 Plak de prompt hieronder in de eerste sessie van een nieuw project (Claude Code, in de map van het project). Hij installeert de basislijst uit [baseline.md](baseline.md) op projectniveau en schrijft in `CLAUDE.md` wanneer het project elke skill moet gebruiken.
 
-Laatst bijgewerkt: 2026-12-22. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
+Laatst bijgewerkt: 2026-12-24. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
 
 Stap 1 tot 3 staan ook letterlijk in [superprompt.md](superprompt.md) (daar stap 3 tot 5). Pas je hier iets aan, doe dat daar ook en zet de datum "Gelijk met setup-prompt.md" in superprompt.md op vandaag.
 
@@ -15,7 +15,7 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - skill-creator: `claude plugin install skill-creator@claude-plugins-official --scope project`
    - claude-code-setup: `claude plugin install claude-code-setup@claude-plugins-official --scope project`
    - agent-skills: `claude plugin marketplace add addyosmani/agent-skills --scope project` en dan `claude plugin install agent-skills@addy-agent-skills --scope project`
-   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf.
+   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf. Zet daarna de gebruiksstatistieken uit met `npx claude-mem telemetry disable`.
    - Humanizer: `claude plugin marketplace add blader/humanizer --scope project` en dan `claude plugin install humanizer@humanizer --scope project`
    - obsidian-skills: `claude plugin marketplace add obsidianmd/obsidian-skills --scope project` en dan `claude plugin install obsidian@obsidian-skills --scope project`
    - planning-with-files: `claude plugin marketplace add OthmanAdi/planning-with-files --scope project` en dan `claude plugin install planning-with-files@planning-with-files --scope project`
@@ -42,5 +42,5 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
 
 4. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
 
-5. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, en de toegevoegde CLAUDE.md-sectie. Commit .claude/settings.json, .mcp.json en CLAUDE.md met de boodschap "Basis-skills opzetten".
+5. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, en de toegevoegde CLAUDE.md-sectie. Commit .claude/settings.json, .claude/skills/, skills-lock.json, .mcp.json en CLAUDE.md met de boodschap "Basis-skills opzetten".
 ```
