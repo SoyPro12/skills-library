@@ -15,7 +15,7 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - skill-creator: `claude plugin install skill-creator@claude-plugins-official --scope project`
    - claude-code-setup: `claude plugin install claude-code-setup@claude-plugins-official --scope project`
    - agent-skills: `claude plugin marketplace add addyosmani/agent-skills --scope project` en dan `claude plugin install agent-skills@addy-agent-skills --scope project`
-   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf. Zet daarna de gebruiksstatistieken uit met `npx claude-mem telemetry disable`.
+   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem@thedotmack --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf. Zet daarna de gebruiksstatistieken uit met `npx claude-mem telemetry disable`.
    - Humanizer: `claude plugin marketplace add blader/humanizer --scope project` en dan `claude plugin install humanizer@humanizer --scope project`
    - obsidian-skills: `claude plugin marketplace add obsidianmd/obsidian-skills --scope project` en dan `claude plugin install obsidian@obsidian-skills --scope project`
    - planning-with-files: `claude plugin marketplace add OthmanAdi/planning-with-files --scope project` en dan `claude plugin install planning-with-files@planning-with-files --scope project`
