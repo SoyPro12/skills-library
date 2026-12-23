@@ -12,9 +12,9 @@ Wil je enkel één deel, gebruik dan [setup-prompt.md](setup-prompt.md) of [fabl
 
 Deel 1 en 2 zijn kopieën. **Wijzigt [setup-prompt.md](setup-prompt.md) of [fable-prompt.md](fable-prompt.md), werk deze superprompt dan in dezelfde PR mee bij**: het Fable-blok in deel 1 moet letterlijk gelijk zijn aan dat in fable-prompt.md, en stap 3 tot 5 hier moeten gelijk zijn aan stap 1 tot 3 van setup-prompt.md. Zet daarna de datums hieronder op vandaag.
 
-- Gelijk met setup-prompt.md van: 2026-12-22
+- Gelijk met setup-prompt.md van: 2026-12-24
 - Gelijk met fable-prompt.md van: 2026-12-12
-- Laatst bijgewerkt: 2026-12-22
+- Laatst bijgewerkt: 2026-12-24
 
 ## Over claude-obsidian op Windows
 
@@ -112,5 +112,5 @@ AFSLUITEN
 
 12. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
 
-13. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, de toegevoegde CLAUDE.md-secties, waar de projectmap in de vault staat en of claude-obsidian daar kan schrijven. Zet ook een eerste ingang in `Logboek.md` over deze setup. Commit .claude/settings.json, .mcp.json, .gitignore en CLAUDE.md met de boodschap "Project opzetten: basis-skills, Fable-instructies en Obsidian-vault".
+13. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, de toegevoegde CLAUDE.md-secties, waar de projectmap in de vault staat en of claude-obsidian daar kan schrijven. Zet ook een eerste ingang in `Logboek.md` over deze setup. Commit .claude/settings.json, .claude/skills/, skills-lock.json, .mcp.json, .gitignore, CLAUDE.md en (als die er is) vault-updates/ met de boodschap "Project opzetten: basis-skills, Fable-instructies en Obsidian-vault".
 ```
