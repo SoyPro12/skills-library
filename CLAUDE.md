@@ -44,7 +44,7 @@ Fable 5.2
 - **archify**: maak een diagram bij de start van het project of van een grote wijziging (plan of architectuur), en met `archify-pr` bij het voorbereiden van een PR met een grote diff.
 - **find-skills**: als een taak om een vaardigheid vraagt die het project nog niet heeft, zoek dan eerst met find-skills (skills.sh en `npx skills find`) naar een bestaande skill. Toon Jonas de beste opties met installaties en GitHub-sterren, en installeer niets zonder Jonas' ja.
 - **skill-creator**: als een werkwijze in dit project voor de tweede keer terugkomt, stel voor er een skill van te maken.
-- **claude-code-setup**: de automation-recommender is op 24 december 2026 één keer gedraaid. Draai hem opnieuw als het project sterk verandert.
+- **claude-code-setup**: de automation-recommender is op 24 december 2026 één keer gedraaid; de aanbeveling staat als voorstel 6 in [superprompt-voorstellen.md](superprompt-voorstellen.md). Draai hem opnieuw als het project sterk verandert.
 
 ## Obsidian-vault bijhouden
 
