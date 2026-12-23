@@ -5,11 +5,11 @@ Elk project van Jonas volgt [superprompt.md](superprompt.md). Komt er iets bij i
 | Project | Repo | Map in de vault | Laatst gelijkgezet |
 |---|---|---|---|
 | Skills | SoyPro12/skills-library | Skills | 2026-12-24 |
-| KitchenAid | Wazig-be/kitchenaid | Kitchen App | 2026-12-24 (PR) |
-| Research agent | SoyPro12/research-agent | Research Agent | 2026-12-24 (PR) |
-| Werkplanning Sarah | SoyPro12/werkplanning-sarah | Werkplanning Sarah | 2026-12-24 (PR) |
-| Voedselverspilling zorgcentrum | SoyPro12/voedselverspilling-zorgcentrum | Voedselverspilling Zorgcentrum | 2026-12-24 (PR) |
-| Game (Robot Roguelite) | SoyPro12/curly-octo-sniffle | Game | 2026-12-24 (PR) |
+| KitchenAid | Wazig-be/kitchenaid | Kitchen App | 2026-12-24 |
+| Research agent | SoyPro12/research-agent | Research Agent | 2026-12-24 |
+| Werkplanning Sarah | SoyPro12/werkplanning-sarah | Werkplanning Sarah | 2026-12-24 |
+| Voedselverspilling zorgcentrum | SoyPro12/voedselverspilling-zorgcentrum | Voedselverspilling Zorgcentrum | 2026-12-24 |
+| Game (Robot Roguelite) | SoyPro12/curly-octo-sniffle | Game | 2026-12-24 |
 | Wifi checker | SoyPro12/wifi-checker | Wifi checker | 2026-12-24 |
 
 Privéprojecten die nog niet openbaar genoemd zijn, staan niet in deze tabel maar in het projectgeheugen van Skills.
