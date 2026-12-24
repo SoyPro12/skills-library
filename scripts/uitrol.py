@@ -7,6 +7,7 @@ Alles komt uit superprompt.md, zodat er maar een bron is. Het script regelt:
 - .claude/settings.json: plugins, marketplaces en modelSettings (vult aan, verwijdert niets)
 - .mcp.json: Playwright
 - CLAUDE.md: het Fable-blok, ontbrekende regels onder "Basis-skills", de korte vault-sectie
+- CLAUDE.md: de sectie "Research library" (een eigen sectie van het project blijft staan)
 - .claude/skills/vault-bijwerken/SKILL.md (maakt hem als hij ontbreekt en neemt eigen vault-regels over)
 Het meldt wat met de hand moet, zoals skills die `npx skills` installeert.
 --check wijzigt niets en eindigt met code 1 als er iets ontbreekt.
@@ -117,7 +118,7 @@ for naam, regel in regels.items():
 
 # Vault: korte sectie in CLAUDE.md, werkwijze in de skill
 SKILL = ".claude/skills/vault-bijwerken/SKILL.md"
-stap11 = deel("11. Leg de werkwijze", "AFSLUITEN")
+stap11 = deel("11. Leg de werkwijze", "DEEL 4")
 deel_a, deel_b = stap11.split("\n   b. ")
 omschrijving = re.search(r'`description`: "([^"]+)"', deel_a)[1]
 punten = lambda t: re.findall(r"(?m)^   - (.+)$", t)
@@ -146,7 +147,15 @@ if not lees(SKILL):
 c = c.replace("mijn vaste opdracht", "Jonas' vaste opdracht").replace("overschrijf mijn eigen tekst", "overschrijf Jonas' eigen tekst")
 c = c.replace("in mijn Obsidian-vault", "in Jonas' Obsidian-vault").replace("voor mijn Obsidian-vault", "voor Jonas' Obsidian-vault")
 c = c.replace("zonder mijn ja", "zonder Jonas' ja").replace("Toon mij de beste", "Toon Jonas de beste")
-schrijf("CLAUDE.md", c, "Fable-blok, basis-skills en vault")
+
+# Onderzoeksbibliotheek: letterlijk; research-agent heeft een eigen sectie en houdt die
+bibliotheek = deel("## Research library", "AFSLUITEN").strip()
+sectie = re.search(r"(?ms)^#+ Research library[^\n]*\n.*?(?=^#|\Z)", c)
+if not sectie:
+    c = c.rstrip() + "\n\n" + bibliotheek + "\n"
+elif "Earlier research is in the public repository" in sectie[0]:
+    c = c[:sectie.start()] + bibliotheek + "\n" + ("\n" if c[sectie.end():] else "") + c[sectie.end():]
+schrijf("CLAUDE.md", c, "Fable-blok, basis-skills, vault en onderzoeksbibliotheek")
 
 if ".claude/settings.local.json" not in lees(".gitignore"):
     schrijf(".gitignore", (lees(".gitignore").rstrip() + "\n.claude/settings.local.json\n").lstrip(), "lokale instellingen")
