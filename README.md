@@ -9,6 +9,7 @@ Jonas' catalogus van interessante Claude/agent skills en repo's.
 - [superprompt-voorstellen.md](superprompt-voorstellen.md): voorstellen uit de wekelijkse controle van de superprompt, met status
 - [uitrol.md](uitrol.md): welke projecten de superprompt volgen en hoe een wijziging naar elk project gaat
 - [scripts/uitrol.py](scripts/uitrol.py): zet een project-repo gelijk met de superprompt
+- [scripts/controleer_sync.py](scripts/controleer_sync.py): controleert of `superprompt.md` gelijk loopt met zijn bronnen; draait op GitHub bij elke pull request
 - [catalog.md](catalog.md): alles wat bewaard is, per categorie, gesorteerd op GitHub-sterren
 - [inbox.md](inbox.md): kandidaten uit de wekelijkse trending-scan, nog niet beoordeeld
 - [projects.md](projects.md): korte profielen van Jonas' projecten, om voorstellen te matchen

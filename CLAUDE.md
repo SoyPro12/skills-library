@@ -1,6 +1,6 @@
 # skills-library
 
-Jonas' catalogus van Claude-skills en repo's, plus de prompts waarmee zijn projecten opgezet worden. Overzicht van de bestanden: [README.md](README.md). Vooral Markdown, en één Python-script. Antwoord in de taal waarin Jonas schrijft.
+Jonas' catalogus van Claude-skills en repo's, plus de prompts waarmee zijn projecten opgezet worden. Overzicht van de bestanden: [README.md](README.md). Vooral Markdown, en twee Python-scripts. Antwoord in de taal waarin Jonas schrijft.
 
 Deze repo is publiek. Zet er geen sleutels, privégegevens of inhoud uit privérepo's in.
 
@@ -9,6 +9,7 @@ Deze repo is publiek. Zet er geen sleutels, privégegevens of inhoud uit privér
 Vaste opdracht van Jonas (2026-12-24): wat er in [superprompt.md](superprompt.md) bijkomt, komt ook in al zijn projecten, ook in projecten die nu nog niet bestaan.
 
 - Wijzig je `superprompt.md` (of `setup-prompt.md` of `fable-prompt.md`), rol dat dan uit in dezelfde taak, zodra de wijziging op `main` staat. Volg [uitrol.md](uitrol.md): daar staan de projecten en de stappen.
+- `python3 scripts/controleer_sync.py` controleert of `superprompt.md` gelijk loopt met `setup-prompt.md` en `fable-prompt.md`. GitHub draait dit bij elke pull request (`.github/workflows/superprompt.yml`). De tests: `python3 -m unittest discover -s tests`.
 - `python3 scripts/uitrol.py <repo> --check` toont wat een project mist, zonder iets te wijzigen.
 - Werk per project met een branch en een pull request. Merge alleen als Jonas dat vraagt: in KitchenAid zet een merge de app live.
 - De wekelijkse controle (maandag 9:12) vangt op wat gemist is en zoekt nieuwe repo's.
