@@ -38,5 +38,5 @@ Bron: [Steering Claude Code](https://claude.com/resources/articles/steering-clau
 ### 5. Gebruiksstatistieken van claude-mem uitzetten (status: Verwerkt, goedgekeurd door Jonas op 2026-12-24)
 claude-mem stuurt standaard anonieme statistieken door. Voorstel: na `npx claude-mem install` ook `npx claude-mem telemetry disable` draaien. Bron: [README van claude-mem](https://github.com/thedotmack/claude-mem).
 
-### 6. Automatisch controleren of de superprompt gelijk loopt (status: Open)
-Aanbeveling van de automation-recommender voor deze repo. `superprompt.md` bevat een letterlijke kopie van `fable-prompt.md` en de stappen uit `setup-prompt.md`. Nu controleert Claude dat met de hand, en er is geen CI. Voorstel: een klein script dat de drie bestanden vergelijkt, en een GitHub Action die het bij elke pull request draait. Een verschil valt dan op voor de merge.
+### 6. Automatisch controleren of de superprompt gelijk loopt (status: Verwerkt, goedgekeurd door Jonas op 2026-12-24)
+Aanbeveling van de automation-recommender voor deze repo. `superprompt.md` bevat een letterlijke kopie van `fable-prompt.md` en de stappen uit `setup-prompt.md`. Claude controleerde dat met de hand. Nu vergelijkt `scripts/controleer_sync.py` de drie bestanden, en een GitHub Action draait het bij elke pull request. Een verschil valt dan op voor de merge.
