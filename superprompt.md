@@ -1,10 +1,11 @@
 # Superprompt voor nieuwe projecten
 
-Eén prompt om een nieuw project in één keer op te zetten. Plak hem in de eerste sessie van het project (Claude Code, in de map van het project, op Jonas' laptop). Hij doet drie dingen:
+Eén prompt om een nieuw project in één keer op te zetten. Plak hem in de eerste sessie van het project (Claude Code, in de map van het project, op Jonas' laptop). Hij doet vier dingen:
 
 1. **Werkinstructies voor Fable 5.2** uit [fable-prompt.md](fable-prompt.md), letterlijk overgenomen en ook in `CLAUDE.md` gezet.
 2. **Basis-skills** uit [setup-prompt.md](setup-prompt.md) (stap 1 tot 3 van die prompt, letterlijk): installeren op projectniveau en gebruiksregels in `CLAUDE.md`. superpowers staat er bewust niet in.
 3. **Obsidian-vault bijhouden**: een projectmap in `C:\Users\jonas\Obsidian Vault\Obsidian Vault` met hub, beslissingen, logboek en architectuur, gekoppeld via [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian), en een skill `/vault-bijwerken` met een korte regel in `CLAUDE.md` zodat elke sessie de vault bijwerkt.
+4. **Onderzoeksbibliotheek**: het project kijkt eerst in de [index van research-agent](https://github.com/SoyPro12/research-agent/blob/main/INDEX.md) voor het iets opnieuw onderzoekt. De tekst komt in `CLAUDE.md`. In de projectinstructies op claude.ai plakt Jonas hem zelf, want Claude kan die instellingen niet wijzigen.
 
 Wil je enkel één deel, gebruik dan [setup-prompt.md](setup-prompt.md) of [fable-prompt.md](fable-prompt.md) apart.
 
@@ -14,7 +15,7 @@ Deel 1 en 2 zijn kopieën. **Wijzigt [setup-prompt.md](setup-prompt.md) of [fabl
 
 - Gelijk met setup-prompt.md van: 2026-12-24
 - Gelijk met fable-prompt.md van: 2026-12-24
-- Laatst bijgewerkt: 2026-12-24
+- Laatst bijgewerkt: 2026-12-24 (deel 4 toegevoegd)
 
 ## Over claude-obsidian op Windows
 
@@ -23,7 +24,7 @@ claude-obsidian schrijft alleen in de vault vanuit WSL, Linux of macOS. Op gewoo
 ## Prompt
 
 ```
-Zet dit nieuwe project volledig op (Jonas, antwoord in het Nederlands). Er zijn drie delen: mijn werkinstructies voor Fable 5.2, mijn basis-skills, en een Obsidian-vault die het project altijd up to date houdt. Werk alle delen af zonder tussendoor te stoppen, behalve waar ik hieronder om mijn ja vraag.
+Zet dit nieuwe project volledig op (Jonas, antwoord in het Nederlands). Er zijn vier delen: mijn werkinstructies voor Fable 5.2, mijn basis-skills, een Obsidian-vault die het project altijd up to date houdt, en mijn onderzoeksbibliotheek. Werk alle delen af zonder tussendoor te stoppen, behalve waar ik hieronder om mijn ja vraag.
 
 DEEL 1: WERKINSTRUCTIES (FABLE 5.2)
 
@@ -116,9 +117,21 @@ Mijn vault staat op mijn laptop in `C:\Users\jonas\Obsidian Vault\Obsidian Vault
    - Schrijf in de vault alleen in de projectmap van dit project, en overschrijf mijn eigen tekst niet.
    - Een taak is pas af als de vault bijgewerkt is.
 
+DEEL 4: ONDERZOEKSBIBLIOTHEEK
+
+12. Zet deze sectie letterlijk in CLAUDE.md, in het Engels zoals ze hier staat. Heeft CLAUDE.md al een eigen sectie "Research library", laat die dan staan.
+
+## Research library
+Earlier research is in the public repository SoyPro12/research-agent. Before you research a topic,
+compare tools or choose an architecture, read its index:
+https://raw.githubusercontent.com/SoyPro12/research-agent/main/INDEX.md
+Open the files the index lists (same base URL plus the path) and build on them instead of repeating
+the work. Check the date of a report before relying on it. The library is read-only from here: new
+research is requested in the Research Agent project.
+
 AFSLUITEN
 
-12. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
+13. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
 
-13. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, de toegevoegde CLAUDE.md-secties, waar de projectmap in de vault staat en of claude-obsidian daar kan schrijven. Zet ook een eerste ingang in `Logboek.md` over deze setup. Commit .claude/settings.json, .claude/skills/, skills-lock.json, .mcp.json, .gitignore, CLAUDE.md en (als die er is) vault-updates/ met de boodschap "Project opzetten: basis-skills, Fable-instructies en Obsidian-vault".
+14. Sluit af met een kort overzicht: wat er geïnstalleerd is, wat al aanwezig was, wat mislukte, de toegevoegde CLAUDE.md-secties, waar de projectmap in de vault staat en of claude-obsidian daar kan schrijven. Hoort dit bij een project op claude.ai, toon dan ook de sectie "Research library" uit stap 12 in een codeblok en vraag mij om ze in de projectinstructies te plakken, als ze daar nog niet in staat; die instellingen kun je zelf niet wijzigen. Zet ook een eerste ingang in `Logboek.md` over deze setup. Commit .claude/settings.json, .claude/skills/, skills-lock.json, .mcp.json, .gitignore, CLAUDE.md en (als die er is) vault-updates/ met de boodschap "Project opzetten: basis-skills, Fable-instructies en Obsidian-vault".
 ```

@@ -5,7 +5,7 @@ Jonas' catalogus van interessante Claude/agent skills en repo's.
 - [baseline.md](baseline.md): de basislijst, skills/repo's die in elk project thuishoren
 - [setup-prompt.md](setup-prompt.md): prompt om een nieuw project op te zetten met de basislijst
 - [fable-prompt.md](fable-prompt.md): werkinstructies voor threads die op Fable 5.2 draaien (effort high)
-- [superprompt.md](superprompt.md): één prompt voor een nieuw project: Fable-instructies, basis-skills en een Obsidian-vault die up to date blijft
+- [superprompt.md](superprompt.md): één prompt voor een nieuw project: Fable-instructies, basis-skills, een Obsidian-vault die up to date blijft en de onderzoeksbibliotheek
 - [superprompt-voorstellen.md](superprompt-voorstellen.md): voorstellen uit de wekelijkse controle van de superprompt, met status
 - [uitrol.md](uitrol.md): welke projecten de superprompt volgen en hoe een wijziging naar elk project gaat
 - [scripts/uitrol.py](scripts/uitrol.py): zet een project-repo gelijk met de superprompt
