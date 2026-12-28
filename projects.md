@@ -37,4 +37,4 @@ Korte omschrijving per project, om voorstellen te matchen. Nieuwe projecten word
 - **Stack**: Unreal Engine 5, eerst Blueprints en later C++; Motion Warping, root-motion montages, Linked Anim Layers, Combat Component, Data Assets, later misschien GAS; baked lighting. Animaties uit Mixamo, Fab en Epic's Game Animation Sample.
 - **Repo**: SoyPro12/curly-octo-sniffle (publiek), plus Obsidian-vault.
 - **Al in gebruik**: basislijst plus claude-obsidian, unreal-mcp (lokale MCP-server in de editor), find-skills; eigen skills `archify`, `archify-pr` en `ue-build-test`.
-- **Goede matches om naar te zoeken**: Unreal Engine-skills en -MCP's (Blueprints, C++, animatie, GAS), gamedesign en balancing, 3D-assets en animatie (bv. Meshy, Blender-MCP), Unreal Automation Tests, performance-profiling, devlogs.
+- **Goede matches om naar te zoeken**: Unreal Engine-skills en -MCP's (Blueprints, C++, animatie, GAS), gamedesign en balancing, 3D-assets, Blender, rigging, retargeting, mocap en animatie (het project maakt modellen met Tripo en zet ze met Blender-scripts om naar FBX; sla dit onderwerp nooit in zijn geheel over), Unreal Automation Tests, performance-profiling, devlogs.

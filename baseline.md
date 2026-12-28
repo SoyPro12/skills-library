@@ -17,7 +17,9 @@ Nieuwe projecten zet je op met [setup-prompt.md](setup-prompt.md).
 | obsidian-skills (incl. obsidian-markdown) | 60.101 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven | ja |
 | claude-code-setup | 50.793 | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Bekijkt een project en beveelt hooks, skills en MCP-servers aan | ja |
 | find-skills | 45.411 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Elk project kan zelf een skill zoeken en voorstellen wanneer een taak er een nodig heeft, via `npx skills` en skills.sh | ja |
+| SkillSpector | 30.887 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scant een skill of plugin van een onbekende auteur op kwaadaardige patronen voor je hem installeert | ja |
 | planning-with-files | 28.840 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning en voortgang van lange taken in bestanden bijhouden | ja |
+| Elephant-Goldfish Model (EGM) | 27.788 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Laat een spec of plan nalezen door reviewers die het gesprek niet kennen, voor er gebouwd wordt | ja |
 | claude-obsidian | 17.364 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Houdt de Obsidian-vault van een project bij als gelinkte kennisbank met bronnen en een health check, naast obsidian-skills (die alleen het formaat regelt) | ja |
 | Playwright CLI | 16.251 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | Elke web-app of pagina in een echte browser testen en bekijken; vervangt Playwright MCP sinds 2026-12-28 | ja |
 

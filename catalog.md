@@ -71,6 +71,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | Claude-code-setup | 50.793 | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Beveelt automatiseringen voor Claude Code aan |
 | find-skills | 45.411 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Zoekt en installeert skills voor een taak via `npx skills` en skills.sh |
 | planning-with-files | 28.840 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Persistente planning in bestanden voor lange taken |
+| Elephant-Goldfish Model (EGM) | 27.788 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Laat een spec of plan nalezen door reviewers zonder het gesprek; ook een drift-rapport tussen docs en code |
 
 ## LLM-toegang en routing
 | Naam | ★ Stars | Repo | Wat het doet |
@@ -87,3 +88,4 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
 | ARTEX | 55.474 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) *(te bevestigen, er bestaan meerdere versies)* | Autonoom AI-pentestsysteem, self-hosted |
+| SkillSpector | 30.887 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scant een skill of plugin op kwaadaardige patronen, prompt injection en datalekken voor je hem installeert |
