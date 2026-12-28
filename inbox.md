@@ -2,6 +2,42 @@
 
 Kandidaten uit de wekelijkse scan. Per item: link, waarom interessant, voor welk project.
 
+## 2026-12-28
+
+Wekelijkse scan, automatisch gestart. Bronnen: GitHub-zoekopdrachten (topics claude-code, claude-skills, agent-skills, skills, mcp en obsidian, nieuw sinds 2026-11-28 of gepusht sinds 2026-12-20), gerichte zoekopdrachten per project, de wekelijkse trending-pagina van GitHub, `npx skills find` voor de installaties en Hacker News. Van VoltAgent/awesome-agent-skills is alleen de eerste pagina met commits bekeken; daar kwam geen kandidaat uit. De trending-pagina van skills.sh toonde alleen de ranglijst aller tijden.
+
+De sterrengroei per week staat alleen vast voor repo's op de trending-pagina van GitHub en voor de items die hier al stonden (zie onderaan). Geen van de negen kandidaten stond op die pagina. Alles hieronder is beoordeeld op de README of de repobeschrijving; niets is geïnstalleerd of getest.
+
+Let op bij het installeren: op 2026-12-22 is een reeks repo's aangemaakt met elk ongeveer 450 sterren en de naam van een bekende tool, bijvoorbeeld `adelcetin/openhands`, `pixelgood8656/devika`, `forgwe958/claude-code-cli` en `margaretthompson1990/claude-code-skills`. Dat patroon wijst op namaak met gekochte sterren. De inhoud is niet onderzocht. Er is ook een tweede `ponytail` (`casoukmilert/ponytail`, 313 sterren); de repo in de catalogus is `DietrichGebert/ponytail`. Controleer dus altijd de eigenaar.
+
+Op Hacker News kreeg een [waarschuwing over een recent Claude-model](https://news.ycombinator.com/item?id=51062162) 626 punten: gebruikers melden genegeerde instructies en ongevraagde codewijzigingen, en raden aan projecten en skills door een model van een andere aanbieder te laten nakijken. Alleen een samenvatting van de discussie is gelezen en de meldingen zijn niet nagekeken.
+
+Overgeslagen: wat al in catalog.md of de inbox staat, `emilkowalski/skills` (68.827 ★, al in KitchenAid), algemene agent-apps (hermes-agent, orca, cc-switch, t3code) en de vele nieuwe repo's over video, 3D en Blender, waaronder cinetic (14.727 ★, +8.024 deze week). Ook overgeslagen: notebooklm-py (20.673 ★), omdat het op ongedocumenteerde Google-API's steunt en dus slecht past bij onbewaakte rondes.
+
+| Naam | Repo | Sterren | Installaties skills.sh | Wat het doet | Project en waarom |
+|---|---|---:|---:|---|---|
+| Agent-Reach | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 127.530 (sinds 02/2026) | 27.800 | Laat een agent Reddit, YouTube, X, GitHub en andere platformen lezen en doorzoeken. | **Research agent**: bereikt discussies en video's die gewone webzoekopdrachten missen. Kijk eerst na welke platformen een login vragen. Installeer niet via PyPI: het pakket met dezelfde naam daar is van iemand anders. |
+| context-mode | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 44.918 (sinds 02/2026) | 3.000 | Lokale plugin die tool-uitvoer in SQLite bewaart en de agent alleen het gevraagde deel geeft. | **Robot Roguelite**: UE-builds en Automation Tests geven lange logs. Doet deels hetzelfde als rtk (inbox) en Headroom (catalogus), dus kies er één. Vraagt Node 24.15 en op Windows Git for Windows. |
+| frontend-slides | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 35.209 (sinds 01/2026) | 1.600 | Maakt presentaties als één HTML-bestand, met stijlvoorbeelden om uit te kiezen, en zet PowerPoint om. | **Voedselverspilling zorgcentrum**: de pitch voor de directie, als één bestand dat zonder installatie in de browser opent. Laatste push in juni. |
+| guizang-ppt-skill | [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 31.815 (sinds 04/2026) | 31.000 | Maakt HTML-presentaties in een magazine- of Zwitserse stijl, met een presentatormodus om te oefenen. | **Voedselverspilling zorgcentrum**: alternatief voor frontend-slides. De Zwitserse stijl is bedoeld voor feiten en analyse, en de presentatormodus helpt bij de voorbereiding. |
+| SkillSpector | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 30.887 (sinds 03/2026) | – | Scant een skill (map, zip of GitHub-link) op kwaadaardige patronen, prompt injection en datalekken voor je hem installeert. | **Alle projecten**: elk project mag via find-skills nieuwe skills voorstellen. Zie het voorstel voor de basislijst. |
+| Plannotator | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 17.845 (sinds 12/2025) | 17.300 (visual-explainer) | Opent een plan, spec of diff lokaal in de browser; je opmerkingen gaan terug naar de agent. | **KitchenAid**: Jonas keurt elk plan goed voor er gebouwd wordt, en opmerkingen naast de tekst zijn preciezer dan in de chat. Ook voor de specs van **Robot Roguelite**. |
+| darwin-skill | [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) | 7.489 (sinds 04/2026) | 12.000 | Verbetert een skill in rondes: aanpassen, uitvoeren, blind beoordelen, en terugdraaien als het niet beter is. | **Research agent**: vergelijkingspunt voor `/upgrade-engine`, vooral de blinde beoordeling. Eén ronde gebruikt volgens de README 16 subagents, dus let op de kosten. De hoofddocumentatie is Chinees; er is een Engelse README. |
+| cloudflare/skills | [cloudflare/skills](https://github.com/cloudflare/skills) | 3.801 (sinds 12/2025) | 189.100 (workers-best-practices) | Officiële skills van Cloudflare voor Workers, wrangler en de Agents SDK. | **Werkplanning Sarah**: de dienst draait op Workers en gebruikt al de skill `wrangler`; `workers-best-practices` vult die aan. Al in gebruik in KitchenAid. |
+| EngineWire (Unreal_mcp) | [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) | 1.177 (sinds 09/2025) | – | MCP-server en editorplugin voor Unreal: levels, Blueprints, animatie, tests en builds. | **Robot Roguelite**: terugvaloptie als de ingebouwde unreal-mcp iets niet kan. UE 5.9 zit nog in de bèta (stabiel is tot 5.8). Gebruik ze nooit samen, door de regel "één schrijver in de editor". |
+
+### Voorstel voor de basislijst
+
+| Naam | Sterren | Waarom in elk project | Installatie (uit de README) | Wanneer gebruiken |
+|---|---:|---|---|---|
+| SkillSpector | 30.887 | Elk project kan via find-skills een skill van een onbekende auteur binnenhalen, en die draait daarna met de rechten van de agent. Volgens de README had 26,1% van 31.132 onderzochte skills een kwetsbaarheid. | `uv tool install --python 3.13 skillspector` | Voor je een skill of plugin installeert: `skillspector scan <map of GitHub-link> --no-llm`. Met `--no-llm` gaat de inhoud niet naar een taalmodel, maar namen en versies van dependencies kunnen wel naar OSV.dev gaan. Een schone scan is geen garantie; toon Jonas het resultaat bij het voorstel. Op Windows met een streng WDAC-beleid raadt de README WSL of Docker aan. |
+
+EGM (voorstel van 2026-12-21) staat nog open. Niet voorgesteld: Plannotator (vooral nuttig waar Jonas plannen zelf goedkeurt) en context-mode (alleen bij lange uitvoer). Uit catalog.md kwam niets nieuws dat in elk project past.
+
+### Sterrengroei in de catalogus sinds 2026-12-21
+
+Grootste stijgers in 7 dagen: ARTEX +7.447, REA +7.158, mattpocock/skills +4.747, ECC +4.711, hyperframes +3.970, ponytail +3.339, superpowers +3.214. Uit de inbox van 2026-12-21: awesome-gamedev-agent-skills +1.812, diagram-design +1.110, EGM +705. Transitions.dev (+1.376) stond ook op de trending-pagina van GitHub.
+
 ## 2026-12-21
 
 Wekelijkse scan, automatisch gestart. Bronnen: GitHub-zoekopdrachten (topics claude-code, claude-skills, claude-code-skills, agent-skills, skills, mcp en obsidian, aangemaakt sinds 2026-11-21; daarnaast repo's met veel sterren die sinds 2026-12-14 gepusht zijn), gerichte zoekopdrachten per project (Unreal, citaties en fact-checking, i18n, Obsidian) en `npx skills find` voor de installaties. Hacker News, de trending-pagina van skills.sh en de commitlijst van VoltAgent/awesome-agent-skills zijn niet bekeken.
