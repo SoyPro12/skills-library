@@ -1,2 +1,5 @@
 .claude/settings.local.json
 __pycache__/
+
+# Playwright CLI: snapshots en logs (kunnen gevoelige gegevens bevatten)
+.playwright-cli/

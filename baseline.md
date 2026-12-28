@@ -17,9 +17,9 @@ Nieuwe projecten zet je op met [setup-prompt.md](setup-prompt.md).
 | obsidian-skills (incl. obsidian-markdown) | 60.101 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Notities, Bases en Canvas in Jonas' Obsidian-vault correct schrijven | ja |
 | claude-code-setup | 50.793 | plugin in [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Bekijkt een project en beveelt hooks, skills en MCP-servers aan | ja |
 | find-skills | 45.411 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Elk project kan zelf een skill zoeken en voorstellen wanneer een taak er een nodig heeft, via `npx skills` en skills.sh | ja |
-| Playwright | 41.566 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Elke web-app of pagina in een echte browser testen en bekijken | ja |
 | planning-with-files | 28.840 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning en voortgang van lange taken in bestanden bijhouden | ja |
 | claude-obsidian | 17.364 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Houdt de Obsidian-vault van een project bij als gelinkte kennisbank met bronnen en een health check, naast obsidian-skills (die alleen het formaat regelt) | ja |
+| Playwright CLI | 16.251 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | Elke web-app of pagina in een echte browser testen en bekijken; vervangt Playwright MCP sinds 2026-12-28 | ja |
 
 ## Kandidaten, eerst bevestigen
 Deze passen misschien in de basislijst, maar het juiste repo is nog niet bevestigd (zie *(te bevestigen)* in catalog.md). Jonas beslist; tot dan niet voorstellen als basis.

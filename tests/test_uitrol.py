@@ -1,4 +1,5 @@
-"""Tests voor de sectie "Research library" in scripts/uitrol.py"""
+"""Tests voor scripts/uitrol.py"""
+import json
 import shutil
 import subprocess
 import sys
@@ -17,7 +18,7 @@ the work. Check the date of a report before relying on it. The library is read-o
 research is requested in the Research Agent project."""
 
 
-class ResearchLibraryTest(unittest.TestCase):
+class UitrolTest(unittest.TestCase):
     def setUp(self):
         self.repo = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.repo)
@@ -29,6 +30,8 @@ class ResearchLibraryTest(unittest.TestCase):
                        capture_output=True, check=not opties)
         return self.md.read_text(encoding="utf-8")
 
+
+class ResearchLibraryTest(UitrolTest):
     def test_tekst_van_jonas_staat_letterlijk_in_superprompt(self):
         self.assertIn(TEKST, (REPO / "superprompt.md").read_text(encoding="utf-8"))
 
@@ -51,6 +54,27 @@ class ResearchLibraryTest(unittest.TestCase):
 
     def test_check_wijzigt_niets(self):
         self.assertEqual(self.draai("# Test\n", "--check"), "# Test\n")
+
+
+class BasisSkillsTest(UitrolTest):
+    """Playwright CLI in plaats van MCP, en aanvullingen op bestaande regels."""
+
+    def test_playwright_mcp_gaat_eruit_en_andere_servers_blijven(self):
+        mcp = self.repo / ".mcp.json"
+        mcp.write_text(json.dumps({"mcpServers": {
+            "playwright": {"command": "npx", "args": ["@playwright/mcp@latest"]},
+            "unreal-mcp": {"type": "http", "url": "http://127.0.0.1:8000/mcp"}}}), encoding="utf-8")
+        self.draai("# Test\n")
+        self.assertEqual(list(json.loads(mcp.read_text(encoding="utf-8"))["mcpServers"]), ["unreal-mcp"])
+
+    def test_bestaande_regels_worden_aangevuld_en_blijven_staan(self):
+        eerste = self.draai("# Test\n\n## Basis-skills\n\n- **Playwright**: eigen tekst.\n"
+                            "- **claude-code-setup**: al gedraaid.\n\n## Daarna\n")
+        self.assertIn("- **Playwright**: eigen tekst. Gebruik daarvoor de skill `playwright-cli`.", eerste)
+        self.assertIn("- **claude-code-setup**: al gedraaid. Vraag Jonas dan ook om `/doctor prompt-audit`", eerste)
+        self.assertEqual(eerste.count("- **plugins op een nieuw toestel**:"), 1)
+        self.assertNotIn("Vraag mij", eerste)
+        self.assertEqual(self.draai(eerste), eerste)
 
 
 if __name__ == "__main__":
