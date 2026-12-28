@@ -15,7 +15,7 @@ Deel 1 en 2 zijn kopieën. **Wijzigt [setup-prompt.md](setup-prompt.md) of [fabl
 
 - Gelijk met setup-prompt.md van: 2026-12-28
 - Gelijk met fable-prompt.md van: 2026-12-24
-- Laatst bijgewerkt: 2026-12-28 (voorstellen 7 tot 11)
+- Laatst bijgewerkt: 2026-12-28 (voorstellen 7 tot 11, SkillSpector en Elephant-Goldfish Model)
 
 ## Over claude-obsidian op Windows
 
@@ -63,6 +63,8 @@ Installeer mijn basis-skills op projectniveau, zodat ze in de repo vastliggen, e
    - archify: `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --copy --yes` (zonder `--global`, zodat het in het project terechtkomt). Lukt dat niet omdat archify.si onbereikbaar is, gebruik dan hetzelfde commando met `tt-a1i/archify` in plaats van `https://archify.si`.
    - claude-obsidian: `claude plugin marketplace add AgriciDaniel/claude-obsidian --scope project` en dan `claude plugin install claude-obsidian@agricidaniel-claude-obsidian --scope project` (vraagt Python 3.11 of nieuwer)
    - Context7: `claude plugin marketplace add upstash/context7 --scope project` en dan `claude plugin install context7@context7-marketplace --scope project`. Aanmelden doe ik zelf, één keer per toestel: vraag mij om Claude Code te herstarten, `/mcp` te openen en Context7 te kiezen. Zet nooit een API-sleutel in de repo.
+   - Elephant-Goldfish Model (EGM): `claude plugin marketplace add google/elephant-goldfish-model --scope project` en dan `claude plugin install egm@egm --scope project`
+   - SkillSpector: `uv tool install --python 3.13 skillspector` (één keer per toestel; ontbreekt `uv`, installeer dat dan eerst, op Windows met `winget install --id=astral-sh.uv -e`). Blokkeert Windows het programma, meld het mij dan en schakel geen beveiliging uit.
    Lukt een installatie niet, ga dan door met de rest en meld aan het einde wat mislukte en waarom.
 
 5. Voeg aan CLAUDE.md (maak het aan als het niet bestaat) een sectie "Basis-skills" toe met deze regels, aangepast aan wat dit project doet:
@@ -76,6 +78,8 @@ Installeer mijn basis-skills op projectniveau, zodat ze in de repo vastliggen, e
    - claude-obsidian: gebruik het wanneer onderzoek, artikels of beslissingen van dit project in mijn Obsidian-vault moeten landen: gelinkte notities met bronnen, en af en toe de health check (dode links, wezen). Schrijf nooit in mappen die gesynchroniseerd of overschreven worden.
    - archify: maak een diagram bij de start van het project of van een grote wijziging (plan of architectuur), en met `archify-pr` bij het voorbereiden van een PR met een grote diff.
    - find-skills: als een taak om een vaardigheid vraagt die het project nog niet heeft, zoek dan eerst met find-skills (skills.sh en `npx skills find`) naar een bestaande skill. Toon mij de beste opties met installaties en GitHub-sterren, en installeer niets zonder mijn ja.
+   - Elephant-Goldfish Model (EGM): laat een spec of plan met ontwerpkeuzes nalezen voor je begint te bouwen, met `/egm:egm-review <pad>`. Gebruik `/egm:egm-review-loop` voor teksten die geen code zijn en `/egm:egm-drift-report <map met docs>` bij een mijlpaal. Het is een reviewstap naast agent-skills en planning-with-files, geen tweede manier van plannen.
+   - SkillSpector: scan elke skill of plugin van buitenaf voor je hem installeert, met `skillspector scan <map of GitHub-link> --no-llm`, en toon het resultaat bij het voorstel. Een schone scan is geen garantie. Ontbreekt het commando op dit toestel, installeer het dan met `uv tool install --python 3.13 skillspector`.
    - skill-creator: als een werkwijze in dit project voor de tweede keer terugkomt, stel voor er een skill van te maken.
    - claude-code-setup: draai de automation-recommender nu één keer en opnieuw als het project sterk verandert. Vraag mij dan ook om `/doctor prompt-audit` te draaien, en pas niets aan zonder mijn ja.
    - plugins op een nieuw toestel: ontbreken de plugins uit `.claude/settings.json` in `claude plugin list` (nieuw toestel of nieuwe kloon), voeg dan elke marketplace uit `extraKnownMarketplaces` toe met `claude plugin marketplace add <repo>` en installeer elke plugin uit `enabledPlugins` met `claude plugin install <plugin>@<marketplace> --scope project`. Vraag mij daarna om `/reload-plugins` te draaien. In een cloud-sessie hoeft dit niet.

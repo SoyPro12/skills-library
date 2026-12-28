@@ -30,3 +30,4 @@ Nog door Jonas zelf te doen, één keer per toestel:
 - Context7 aanmelden via `/mcp`.
 - `npx claude-mem telemetry disable` draaien, en `"CLAUDE_MEM_AUTO_UPDATE": "false"` zetten in `~/.claude-mem/settings.json`.
 - `npm install -g @playwright/cli@latest` draaien.
+- `uv tool install --python 3.13 skillspector` draaien.

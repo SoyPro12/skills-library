@@ -36,11 +36,13 @@ Overgeslagen: wat al in catalog.md of de inbox staat, `emilkowalski/skills` (68.
 
 ### Voorstel voor de basislijst
 
+Goedgekeurd door Jonas op 2026-12-28: SkillSpector staat nu in `baseline.md`, `setup-prompt.md`, `superprompt.md` en `catalog.md`.
+
 | Naam | Sterren | Waarom in elk project | Installatie (uit de README) | Wanneer gebruiken |
 |---|---:|---|---|---|
 | SkillSpector | 30.887 | Elk project kan via find-skills een skill van een onbekende auteur binnenhalen, en die draait daarna met de rechten van de agent. Volgens de README had 26,1% van 31.132 onderzochte skills een kwetsbaarheid. | `uv tool install --python 3.13 skillspector` | Voor je een skill of plugin installeert: `skillspector scan <map of GitHub-link> --no-llm`. Met `--no-llm` gaat de inhoud niet naar een taalmodel, maar namen en versies van dependencies kunnen wel naar OSV.dev gaan. Een schone scan is geen garantie; toon Jonas het resultaat bij het voorstel. Op Windows met een streng WDAC-beleid raadt de README WSL of Docker aan. |
 
-EGM (voorstel van 2026-12-21) staat nog open. Niet voorgesteld: Plannotator (vooral nuttig waar Jonas plannen zelf goedkeurt) en context-mode (alleen bij lange uitvoer). Uit catalog.md kwam niets nieuws dat in elk project past.
+Niet voorgesteld: Plannotator (vooral nuttig waar Jonas plannen zelf goedkeurt) en context-mode (alleen bij lange uitvoer). Uit catalog.md kwam niets nieuws dat in elk project past.
 
 ### Sterrengroei in de catalogus sinds 2026-12-21
 
@@ -64,6 +66,8 @@ Overgeslagen: alles wat al in catalog.md of de inbox staat. Ook overgeslagen: [a
 | unreal-5.9-skill | [chongdashu/unreal-5.9-skill](https://github.com/chongdashu/unreal-5.9-skill) | 34 (sinds 12/11) | – | Ervaringslessen voor een game in UE 5.9 met een coding agent over de ingebouwde Unreal MCP-server: project opzetten, input, assets importeren, packagen. | **Robot Roguelite**: exact Jonas' opzet (UE 5.9 + ingebouwde unreal-mcp). Weinig sterren, maar de lessen over samenwerken met een mens in de open editor sluiten aan bij de regel "één schrijver in de editor". Eerst lezen, dan overnemen wat in `findings.md` nog ontbreekt. |
 
 ### Voorstel voor de basislijst
+
+Goedgekeurd door Jonas op 2026-12-28: Elephant-Goldfish Model (EGM) staat nu in `baseline.md`, `setup-prompt.md`, `superprompt.md` en `catalog.md`.
 
 | Naam | Sterren | Waarom in elk project | Installatie (uit de README) | Wanneer gebruiken |
 |---|---:|---|---|---|
