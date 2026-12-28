@@ -4,7 +4,48 @@ Resultaat van de wekelijkse controle van [superprompt.md](superprompt.md) (maand
 
 Jonas kiest wat erin komt. Status per voorstel: Open, Goedgekeurd, Afgewezen of Verwerkt. Een afgewezen voorstel komt niet terug, tenzij de bron veranderd is.
 
-Bronnen gecontroleerd tot: Claude Code 2.1.357, documentatie van 2026-12-24.
+Bronnen gecontroleerd tot: Claude Code 2.1.358, documentatie van 2026-12-28.
+
+## 2026-12-28
+
+Installatietest in een leeg project op Linux met Claude Code 2.1.358: de 9 plugins, Playwright MCP en find-skills installeren met de commando's uit de prompt. `https://archify.si` is vanuit de cloud niet bereikbaar; installeren vanuit `tt-a1i/archify` lukte. Niet getest: `npx claude-mem install`, aanmelden bij Context7, Windows en de vault. De superprompt loopt gelijk met zijn bronnen. De promptgids voor Fable 5.2 vraagt geen wijziging aan het Fable-blok.
+
+### 7. Plugins installeren op een nieuw toestel (status: Open)
+De prompt zegt dat elke sessie de skills heeft omdat ze in de repo vastliggen. Voor plugins klopt dat niet. `.claude/settings.json` zet een plugin aan, maar downloadt hem niet: per kloon moet je hem één keer installeren. In een verse kloon van een bestaand project gaf `claude plugin list` "No plugins installed". Dat raakt vooral de Game, die op de laptop en de desktop draait. Skills in `.claude/skills/` en Playwright MCP hebben dit probleem niet.
+
+Tekst voor de sectie "Basis-skills" in CLAUDE.md (stap 5 van de superprompt, stap 3 van de setup-prompt):
+
+> - plugins op een nieuw toestel: ontbreken de plugins uit `.claude/settings.json` in `claude plugin list` (nieuw toestel of nieuwe kloon), voeg dan elke marketplace uit `extraKnownMarketplaces` toe met `claude plugin marketplace add <repo>` en installeer elke plugin uit `enabledPlugins` met `claude plugin install <plugin>@<marketplace> --scope project`. Vraag mij daarna om `/reload-plugins` te draaien. In een cloud-sessie hoeft dit niet.
+
+Getest: met deze stappen stonden alle 9 plugins er, zonder wijziging in de repo. Nadeel: één regel meer in elke CLAUDE.md, en Claude moet eraan denken. Bron: [Enabled in project settings but not installed](https://code.claude.com/docs/en/plugins/loading#enabled-in-project-settings-but-not-installed).
+
+### 8. Terugvaloptie voor archify (status: Open)
+Het commando voor archify faalt als `archify.si` niet bereikbaar is, zoals in elke cloud-sessie tot nu toe. De GitHub-repo van dezelfde maker werkt wel. Voeg achter het commando in stap 4 (setup-prompt: stap 2) toe:
+
+> Lukt dat niet omdat archify.si onbereikbaar is, gebruik dan hetzelfde commando met `tt-a1i/archify` in plaats van `https://archify.si`.
+
+Geen nadeel gevonden. Bron: [README van archify](https://github.com/tt-a1i/archify), dat beide als officiële kanalen noemt, en de installatietest hierboven.
+
+### 9. Automatische updates van claude-mem uitzetten (status: Open)
+claude-mem controleert elke dag op een nieuwe versie en installeert die zelf. De plugin leest mee met wat Claude doet, dus een foute of kwaadwillige update komt ongezien op het toestel. Voeg in stap 4 (setup-prompt: stap 2) toe, na het uitzetten van de statistieken:
+
+> Zet ook automatische updates uit: `"CLAUDE_MEM_AUTO_UPDATE": "false"` in `~/.claude-mem/settings.json` (behoud wat er al staat).
+
+Nadeel: herstelde fouten komen er dan pas als Jonas zelf bijwerkt. Niet uitgeprobeerd. Bron: [README van claude-mem](https://github.com/thedotmack/claude-mem).
+
+### 10. Regelbestanden laten nakijken met `/doctor prompt-audit` (status: Open)
+Claude Code heeft een ingebouwde controle die CLAUDE.md, skills en subagents doorzoekt op verouderde of tegenstrijdige tekst. Ze toont voorstellen en wijzigt niets zonder ja. Dat past bij de regel in het Fable-blok over oude voorzichtigheden, en bij CLAUDE.md-bestanden die al 1.000 tot 3.000 woorden tellen. Vul de regel over claude-code-setup in stap 5 (setup-prompt: stap 3) aan met:
+
+> Vraag mij dan ook om `/doctor prompt-audit` te draaien, en pas niets aan zonder mijn ja.
+
+Nadeel: Jonas moet het commando zelf typen. Niet uitgeprobeerd. Bron: [Audit your instruction files](https://code.claude.com/docs/en/memory#audit-your-instruction-files).
+
+### 11. Playwright CLI in plaats van Playwright MCP (status: Open)
+Microsoft raadt voor coding agents nu de Playwright CLI met een skill aan, omdat die minder context gebruikt dan de MCP-server. Installatie:
+
+> `npm install -g @playwright/cli@latest` en dan `playwright-cli install --skills=claude`
+
+De skill installeerde in een leeg project; het testen van een pagina ermee is niet geprobeerd. Nadelen: de CLI moet op elk toestel apart geïnstalleerd worden, en `scripts/uitrol.py` en alle projecten moeten mee veranderen. Advies: eerst in één project proberen. Bron: [README van Playwright MCP](https://github.com/microsoft/playwright-mcp) en [playwright-cli](https://github.com/microsoft/playwright-cli).
 
 ## 2026-12-24
 
