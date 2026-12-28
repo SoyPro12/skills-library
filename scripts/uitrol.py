@@ -5,8 +5,8 @@ Gebruik: python3 scripts/uitrol.py <pad naar repo> [--map "<projectmap in de vau
 
 Alles komt uit superprompt.md, zodat er maar een bron is. Het script regelt:
 - .claude/settings.json: plugins, marketplaces en modelSettings (vult aan, verwijdert niets)
-- .mcp.json: Playwright
-- CLAUDE.md: het Fable-blok, ontbrekende regels onder "Basis-skills", de korte vault-sectie
+- .mcp.json: haalt Playwright MCP eruit, want de Playwright CLI vervangt die
+- CLAUDE.md: het Fable-blok, ontbrekende regels onder "Basis-skills" en aanvullingen op bestaande regels, de korte vault-sectie
 - CLAUDE.md: de sectie "Research library" (een eigen sectie van het project blijft staan)
 - .claude/skills/vault-bijwerken/SKILL.md (maakt hem als hij ontbreekt en neemt eigen vault-regels over)
 Het meldt wat met de hand moet, zoals skills die `npx skills` installeert.
@@ -81,13 +81,12 @@ for model, inst in json.loads(m[1]).items():
     nieuw.setdefault("modelSettings", {}).setdefault(model, {}).update(inst)
 schrijf_json(".claude/settings.json", nieuw, oud, "plugins en effort")
 
-if "playwright" not in mcp.get("mcpServers", {}):
+if "@playwright/mcp" in json.dumps(mcp.get("mcpServers", {}).get("playwright", {})):
     n = json.loads(json.dumps(mcp))
-    n.setdefault("mcpServers", {})["playwright"] = {
-        "type": "stdio", "command": "npx", "args": ["@playwright/mcp@latest"], "env": {}}
-    schrijf_json(".mcp.json", n, mcp, "Playwright")
+    del n["mcpServers"]["playwright"]
+    schrijf_json(".mcp.json", n, mcp, "Playwright MCP eruit")
 
-for skill in re.findall(r"--skill ([\w-]+)", installatie):
+for skill in re.findall(r"--skill ([\w-]+)", installatie) + ["playwright-cli"]:
     if not (a.repo / ".claude/skills" / skill / "SKILL.md").exists():
         hand.append(f"skill {skill} ontbreekt (installeer met het commando uit superprompt.md)")
 
@@ -104,7 +103,20 @@ else:
 
 if not re.search(r"(?i)basis-skills", c) and len([n for n in regels if n.lower() in c.lower()]) < 5:
     c = c.rstrip() + "\n\n## Basis-skills\n"
+voor_jonas = lambda t: t.replace("Vraag mij", "Vraag Jonas").replace("zonder mijn ja", "zonder Jonas' ja")
+# Aanvulling op een regel die het project al heeft: (skill, herkenning, begin van de aanvulling)
+for naam, herkenning, begin in [("Playwright", "`playwright-cli`", "Gebruik daarvoor de skill"),
+                                ("claude-code-setup", "/doctor prompt-audit", "Vraag mij dan ook")]:
+    regel = re.search(rf"(?m)^- (\*\*)?{naam}(\*\*)?:.*$", c)
+    if herkenning in c or naam.lower() not in c.lower():
+        continue
+    if regel:
+        extra = regels[naam][regels[naam].index(begin):]
+        c = c[:regel.end()].rstrip() + " " + voor_jonas(extra) + c[regel.end():]
+    else:
+        hand.append(f"vul de tekst over {naam} aan (zie superprompt.md stap 5)")
 for naam, regel in regels.items():
+    regel = voor_jonas(regel)
     if naam.lower() in c.lower():
         continue
     kop = re.search(r"(?m)^(#+) Basis-skills.*$", c)

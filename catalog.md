@@ -7,8 +7,9 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 |---|---:|---|---|
 | scrapling | 110.796 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scraping-framework dat ook bot-beveiliging aankan |
 | chrome mcp | 64.881 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) *(te bevestigen)* | Chrome DevTools voor coding agents: debuggen, performance, netwerk |
-| Playwright | 41.566 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser automatiseren en testen vanuit een agent |
+| Playwright MCP | 41.566 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser automatiseren en testen vanuit een agent |
 | agent-desktop | 29.661 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Computer-use CLI voor AI agents |
+| Playwright CLI | 16.251 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | Browser testen vanuit een agent met een skill en minder context dan de MCP-server; in de basislijst |
 | perplexity | 2.722 | [perplexityai/modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) *(te bevestigen)* | Officiële Perplexity MCP-server voor webonderzoek |
 
 ## Design, UI en animatie

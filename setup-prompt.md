@@ -2,12 +2,12 @@
 
 Plak de prompt hieronder in de eerste sessie van een nieuw project (Claude Code, in de map van het project). Hij installeert de basislijst uit [baseline.md](baseline.md) op projectniveau en schrijft in `CLAUDE.md` wanneer het project elke skill moet gebruiken.
 
-Laatst bijgewerkt: 2026-12-24. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
+Laatst bijgewerkt: 2026-12-28. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
 
 Stap 1 tot 3 staan ook letterlijk in [superprompt.md](superprompt.md) (daar stap 3 tot 5). Pas je hier iets aan, doe dat daar ook en zet de datum "Gelijk met setup-prompt.md" in superprompt.md op vandaag.
 
 ```
-Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). Installeer ze op projectniveau, zodat ze in de repo vastliggen en elke sessie ze heeft, en zorg dat het project ze ook echt gebruikt.
+Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). Installeer ze op projectniveau, zodat ze in de repo vastliggen, en zorg dat het project ze ook echt gebruikt.
 
 1. Controleer eerst wat er al is: `claude plugin list`, `claude mcp list`, `npx skills list` en een bestaande CLAUDE.md. Sla over wat al geïnstalleerd is. Bekijk bij twijfel de README van de repo voor het actuele installatiecommando; die gaat voor op wat hieronder staat.
 
@@ -15,13 +15,13 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - skill-creator: `claude plugin install skill-creator@claude-plugins-official --scope project`
    - claude-code-setup: `claude plugin install claude-code-setup@claude-plugins-official --scope project`
    - agent-skills: `claude plugin marketplace add addyosmani/agent-skills --scope project` en dan `claude plugin install agent-skills@addy-agent-skills --scope project`
-   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem@thedotmack --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf. Zet daarna de gebruiksstatistieken uit met `npx claude-mem telemetry disable`.
+   - claude-mem: `claude plugin marketplace add thedotmack/claude-mem --scope project` en dan `claude plugin install claude-mem@thedotmack --scope project`. Daarna `npx claude-mem install` om de lokale worker op te zetten; als dat een browser opent voor keuzes, laat mij die keuzes maken en maak ze niet zelf. Zet daarna de gebruiksstatistieken uit met `npx claude-mem telemetry disable`. Zet ook automatische updates uit: `"CLAUDE_MEM_AUTO_UPDATE": "false"` in `~/.claude-mem/settings.json` (behoud wat er al staat).
    - Humanizer: `claude plugin marketplace add blader/humanizer --scope project` en dan `claude plugin install humanizer@humanizer --scope project`
    - obsidian-skills: `claude plugin marketplace add obsidianmd/obsidian-skills --scope project` en dan `claude plugin install obsidian@obsidian-skills --scope project`
    - planning-with-files: `claude plugin marketplace add OthmanAdi/planning-with-files --scope project` en dan `claude plugin install planning-with-files@planning-with-files --scope project`
-   - Playwright MCP: `claude mcp add playwright --scope project -- npx @playwright/mcp@latest`
+   - Playwright CLI: `npm install -g @playwright/cli@latest` (één keer per toestel) en dan in het project `playwright-cli install --skills=claude`. Staat Playwright MCP al in `.mcp.json`, haal die eruit.
    - find-skills: `npx skills add vercel-labs/skills --skill find-skills -a claude-code -y` (installeert standaard in het project; vraagt Node.js 22.20 of nieuwer)
-   - archify: `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --copy --yes` (zonder `--global`, zodat het in het project terechtkomt)
+   - archify: `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --copy --yes` (zonder `--global`, zodat het in het project terechtkomt). Lukt dat niet omdat archify.si onbereikbaar is, gebruik dan hetzelfde commando met `tt-a1i/archify` in plaats van `https://archify.si`.
    - claude-obsidian: `claude plugin marketplace add AgriciDaniel/claude-obsidian --scope project` en dan `claude plugin install claude-obsidian@agricidaniel-claude-obsidian --scope project` (vraagt Python 3.11 of nieuwer)
    - Context7: `claude plugin marketplace add upstash/context7 --scope project` en dan `claude plugin install context7@context7-marketplace --scope project`. Aanmelden doe ik zelf, één keer per toestel: vraag mij om Claude Code te herstarten, `/mcp` te openen en Context7 te kiezen. Zet nooit een API-sleutel in de repo.
    Lukt een installatie niet, ga dan door met de rest en meld aan het einde wat mislukte en waarom.
@@ -30,7 +30,7 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - planning-with-files: gebruik bij elke taak van meer dan een paar stappen; hou plan, bevindingen en voortgang bij in bestanden in plaats van alleen in de chat.
    - agent-skills: volg deze skills bij het bouwen: eerst een korte spec, test-driven werken, en een code review voor je iets als klaar meldt.
    - claude-mem / mem-search: zoek bij de start van een taak in het geheugen naar eerdere beslissingen en werk over dit onderwerp; herhaal geen werk dat al gedaan is.
-   - Playwright: test elke wijziging aan een web-app of pagina in een echte browser en bekijk het resultaat voor je zegt dat het werkt.
+   - Playwright: test elke wijziging aan een web-app of pagina in een echte browser en bekijk het resultaat voor je zegt dat het werkt. Gebruik daarvoor de skill `playwright-cli`. Ontbreekt het commando op dit toestel, installeer het dan met `npm install -g @playwright/cli@latest`.
    - Context7: zoek de actuele documentatie op voor je code schrijft of een fout zoekt in code die een externe library, framework of SDK gebruikt, en altijd bij een API die sinds je training veranderd kan zijn. Vermeld de versie die dit project gebruikt.
    - Humanizer: haal elke tekst voor mensen (README, documentatie, berichten, UI-teksten) door Humanizer voor je hem oplevert.
    - obsidian-skills: notities voor mijn Obsidian-vault schrijf je in Obsidian-flavored Markdown (wikilinks, callouts, properties); gebruik Bases en Canvas waar dat past.
@@ -38,7 +38,8 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - archify: maak een diagram bij de start van het project of van een grote wijziging (plan of architectuur), en met `archify-pr` bij het voorbereiden van een PR met een grote diff.
    - find-skills: als een taak om een vaardigheid vraagt die het project nog niet heeft, zoek dan eerst met find-skills (skills.sh en `npx skills find`) naar een bestaande skill. Toon mij de beste opties met installaties en GitHub-sterren, en installeer niets zonder mijn ja.
    - skill-creator: als een werkwijze in dit project voor de tweede keer terugkomt, stel voor er een skill van te maken.
-   - claude-code-setup: draai de automation-recommender nu één keer en opnieuw als het project sterk verandert.
+   - claude-code-setup: draai de automation-recommender nu één keer en opnieuw als het project sterk verandert. Vraag mij dan ook om `/doctor prompt-audit` te draaien, en pas niets aan zonder mijn ja.
+   - plugins op een nieuw toestel: ontbreken de plugins uit `.claude/settings.json` in `claude plugin list` (nieuw toestel of nieuwe kloon), voeg dan elke marketplace uit `extraKnownMarketplaces` toe met `claude plugin marketplace add <repo>` en installeer elke plugin uit `enabledPlugins` met `claude plugin install <plugin>@<marketplace> --scope project`. Vraag mij daarna om `/reload-plugins` te draaien. In een cloud-sessie hoeft dit niet.
 
 4. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
 
