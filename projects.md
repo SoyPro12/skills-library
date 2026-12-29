@@ -32,6 +32,19 @@ Korte omschrijving per project, om voorstellen te matchen. Nieuwe projecten word
 - **Al in gebruik**: basislijst plus frontend-design, Context7 (MCP), skill `wrangler`, find-skills; eigen skills `shift-parser-check` en `planning-conventies`.
 - **Goede matches om naar te zoeken**: Cloudflare Workers-skills, vision/OCR en tabellen uit afbeeldingen lezen, structured output met Claude, Apple Shortcuts/iOS-automatisering, kalender (ICS/CalDAV), test-driven parsers.
 
+## Wifi checker
+- **Wat**: app die offline uitzoekt waarom de wifi of het internet niet werkt, veilige herstelstappen zelf uitvoert en nameet of het hielp, en een verbinding die wel werkt beter helpt maken. Nederlandstalig, voor Jonas' Windows-laptop.
+- **Stack**: TypeScript dat Node rechtstreeks uitvoert (geen buildstap, geen pakketten tijdens het draaien), PowerShell en `netsh`, scherm in een eigen Edge-venster, installatiebestand met Inno Setup; GitHub Actions (`Tests`).
+- **Repo**: SoyPro12/wifi-checker (publiek; geen netwerknamen, hardware-adressen of wifi-sleutels in git).
+- **Al in gebruik**: basislijst plus Context7, Microsoft Learn (MCP) en find-skills; eigen skills `nieuwe-versie` en `vault-bijwerken`, en hooks die privégegevens tegenhouden.
+- **Goede matches om naar te zoeken**: Windows-netwerkdiagnose, PowerShell, wifi-metingen en -optimalisatie, desktop-installatie en updates zonder framework, toegankelijke uitleg voor niet-technische gebruikers.
+
+## PC Checker
+- **Wat**: zoekt problemen op Jonas' Windows-pc's uit, te beginnen met een geluidsprobleem.
+- **Repo**: SoyPro12/pc-checker (privé).
+- **Al in gebruik**: basislijst; eigen skill om de geluidsinstellingen uit te lezen (leest alleen).
+- **Goede matches om naar te zoeken**: Windows-diagnose, audio en drivers, gebeurtenislogboek, PowerShell.
+
 ## Robot Roguelite (werktitel)
 - **Wat**: third-person roguelite actiegame in Unreal Engine 5 met freeflow combat (zoals Batman Arkham en de oude Assassin's Creed-games), golven vijanden per arena en een portaal naar het volgende level. Hoofdpersonage is een half kapotte mens die per upgrade meer cyborg wordt (uiterlijk, animatiesets en kracht). Meerdere klassen (ninja, ridder, magiër, gunslinger), een kloon-ability en een eindbaas met transformatie.
 - **Stack**: Unreal Engine 5, eerst Blueprints en later C++; Motion Warping, root-motion montages, Linked Anim Layers, Combat Component, Data Assets, later misschien GAS; baked lighting. Animaties uit Mixamo, Fab en Epic's Game Animation Sample.
