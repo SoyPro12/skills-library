@@ -1,6 +1,6 @@
 # Catalogus
 
-GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar minste sterren. Momentopname van 2026-12-28. Bij een skill of plugin uit een groter repo (skill-creator, claude-code-setup, shadcn, copywriting) staan de sterren van dat hele repo.
+GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar minste sterren. Momentopname van 2026-12-28 (Orca, Paperclip, Autoresearch en God's Eye View: 2026-12-30). Bij een skill of plugin uit een groter repo (skill-creator, claude-code-setup, shadcn, copywriting) staan de sterren van dat hele repo.
 
 ## Browser, web en scraping
 | Naam | ★ Stars | Repo | Wat het doet |
@@ -82,6 +82,9 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 ## Bots en agents
 | Naam | ★ Stars | Repo | Wat het doet |
 |---|---:|---|---|
+| Orca | 224.755 | [stablyai/orca](https://github.com/stablyai/orca) | App om meerdere coding agents (Claude Code, Codex, ...) naast elkaar te laten werken, elk in een eigen worktree; desktop en mobiel |
+| Paperclip | 125.509 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | Dashboard dat een team van AI-agents aanstuurt: doelen, taken, budgetten en goedkeuringen |
+| Autoresearch | 103.451 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) *(te bevestigen, er bestaan meerdere versies)* | Agent die 's nachts zelf experimenten draait op een kleine LLM-training en alleen verbeteringen houdt |
 | openmausbot | 33.445 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source bot met eigen virtuele machine |
 
 ## Security
@@ -89,3 +92,8 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 |---|---:|---|---|
 | ARTEX | 55.474 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) *(te bevestigen, er bestaan meerdere versies)* | Autonoom AI-pentestsysteem, self-hosted |
 | SkillSpector | 30.887 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scant een skill of plugin op kwaadaardige patronen, prompt injection en datalekken voor je hem installeert |
+
+## Kaarten en live data
+| Naam | ★ Stars | Repo | Wat het doet |
+|---|---:|---|---|
+| God's Eye View | 70.660 | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 3D-wereldbol in de browser met live vluchten, schepen, satellieten, weer en publieke camera's; heeft een MCP-server |
