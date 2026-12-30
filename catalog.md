@@ -84,7 +84,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 |---|---:|---|---|
 | Orca | 224.755 | [stablyai/orca](https://github.com/stablyai/orca) | App om meerdere coding agents (Claude Code, Codex, ...) naast elkaar te laten werken, elk in een eigen worktree; desktop en mobiel |
 | Paperclip | 125.509 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | Dashboard dat een team van AI-agents aanstuurt: doelen, taken, budgetten en goedkeuringen |
-| Autoresearch | 103.451 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) *(te bevestigen, er bestaan meerdere versies)* | Agent die 's nachts zelf experimenten draait op een kleine LLM-training en alleen verbeteringen houdt |
+| Autoresearch | 103.451 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | Agent die 's nachts zelf experimenten draait op een kleine LLM-training en alleen verbeteringen houdt |
 | openmausbot | 33.445 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source bot met eigen virtuele machine |
 
 ## Security
