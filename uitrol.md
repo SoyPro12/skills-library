@@ -9,7 +9,7 @@ Elk project van Jonas volgt [superprompt.md](superprompt.md). Komt er iets bij i
 | Research agent | SoyPro12/research-agent | Research Agent | 2026-12-31 |
 | Werkplanning Sarah | SoyPro12/werkplanning-sarah | Werkplanning Sarah | 2026-12-31 |
 | Voedselverspilling zorgcentrum | SoyPro12/voedselverspilling-zorgcentrum | Voedselverspilling Zorgcentrum | 2026-12-31 |
-| Game (Robot Roguelite) | SoyPro12/curly-octo-sniffle | Game | 2026-12-28 |
+| Game (Robot Roguelite) | SoyPro12/curly-octo-sniffle | Game | 2026-12-31 |
 | Wifi checker | SoyPro12/wifi-checker | Wifi checker | 2026-12-31 |
 | PC Checker | SoyPro12/pc-checker (privé) | zie de CLAUDE.md van het project | 2026-12-31 |
 
@@ -30,7 +30,7 @@ De Game-repo is groot: haal hem op met `--filter=blob:none --no-checkout` en `gi
 
 ## Nog mee te nemen bij de volgende uitrol
 
-- Game: de werkinstructies van 2026-12-31 (vier regels voor elk model, en de regels over planning, kleine wijzigingen, Humanizer, diagrammen en claude-code-setup). Jonas vroeg om de Game die dag over te slaan.
+- Niets. De Game volgde op 2026-12-31 in [PR 44](https://github.com/SoyPro12/curly-octo-sniffle/pull/44).
 
 ## Nog door Jonas zelf te doen, één keer per toestel
 
