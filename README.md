@@ -12,6 +12,7 @@ Jonas' catalogus van interessante Claude/agent skills en repo's.
 - [scripts/controleer_sync.py](scripts/controleer_sync.py): controleert of `superprompt.md` gelijk loopt met zijn bronnen; draait op GitHub bij elke pull request
 - [catalog.md](catalog.md): alles wat bewaard is, per categorie, gesorteerd op GitHub-sterren
 - [inbox.md](inbox.md): kandidaten uit de wekelijkse trending-scan, nog niet beoordeeld
+- [mods/prompt-master](mods/prompt-master/README.md): mod voor Claude Code met een knop die je ruwe prompt herschrijft voor je hem verstuurt; te installeren via de marketplace `SoyPro12/skills-library`
 - [projects.md](projects.md): korte profielen van Jonas' projecten, om voorstellen te matchen
 
 ## Werkwijze

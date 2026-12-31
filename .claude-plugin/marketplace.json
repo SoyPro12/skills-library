@@ -1,0 +1,12 @@
+{
+  "name": "skills-library",
+  "description": "Mods for Claude Code from the skills-library repo.",
+  "owner": { "name": "SoyPro12" },
+  "plugins": [
+    {
+      "name": "prompt-master",
+      "source": "./mods/prompt-master",
+      "description": "A Prompt Master button above the prompt box that rewrites your rough prompt into a better one before you send it."
+    }
+  ]
+}
