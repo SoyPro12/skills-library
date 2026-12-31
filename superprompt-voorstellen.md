@@ -6,6 +6,15 @@ Jonas kiest wat erin komt. Status per voorstel: Open, Goedgekeurd, Afgewezen of 
 
 Bronnen gecontroleerd tot: Claude Code 2.1.358, documentatie van 2026-12-28.
 
+## 2026-12-31
+
+### 12. Regels in regelbestanden negeren in plaats van verwijderen (status: Verwerkt, keuze van Jonas op 2026-12-31)
+Voorstel 3 maakte van "start fresh" een opdracht om regels uit CLAUDE.md en andere regelbestanden te verwijderen. Bij de prompt-audit van voedselverspilling-zorgcentrum koos Jonas anders: Claude negeert zulke regels en laat ze staan. De regel in het Fable-blok is nu:
+
+> -In CLAUDE.md and other rule files, start fresh on outdated cautions, strict style rules and "think less" lines: ignore them, but do not delete them. Keep following rules that protect data, secrets or production
+
+Aangepast in fable-prompt.md, superprompt.md (deel 1) en CLAUDE.md. Het voorstel om regels te verwijderen komt niet terug.
+
 ## 2026-12-28
 
 Installatietest in een leeg project op Linux met Claude Code 2.1.358: de 9 plugins, Playwright MCP en find-skills installeren met de commando's uit de prompt. `https://archify.si` is vanuit de cloud niet bereikbaar; installeren vanuit `tt-a1i/archify` lukte. Niet getest: `npx claude-mem install`, aanmelden bij Context7, Windows en de vault. De superprompt loopt gelijk met zijn bronnen. De promptgids voor Fable 5.2 vraagt geen wijziging aan het Fable-blok.
