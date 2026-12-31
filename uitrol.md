@@ -4,14 +4,14 @@ Elk project van Jonas volgt [superprompt.md](superprompt.md). Komt er iets bij i
 
 | Project | Repo | Map in de vault | Laatst gelijkgezet |
 |---|---|---|---|
-| Skills | SoyPro12/skills-library | Skills | 2026-12-28 |
-| KitchenAid | Wazig-be/kitchenaid | Kitchen App | 2026-12-28 |
-| Research agent | SoyPro12/research-agent | Research Agent | 2026-12-28 |
-| Werkplanning Sarah | SoyPro12/werkplanning-sarah | Werkplanning Sarah | 2026-12-28 |
-| Voedselverspilling zorgcentrum | SoyPro12/voedselverspilling-zorgcentrum | Voedselverspilling Zorgcentrum | 2026-12-28 |
+| Skills | SoyPro12/skills-library | Skills | 2026-12-31 |
+| KitchenAid | Wazig-be/kitchenaid | Kitchen App | 2026-12-31 |
+| Research agent | SoyPro12/research-agent | Research Agent | 2026-12-31 |
+| Werkplanning Sarah | SoyPro12/werkplanning-sarah | Werkplanning Sarah | 2026-12-31 |
+| Voedselverspilling zorgcentrum | SoyPro12/voedselverspilling-zorgcentrum | Voedselverspilling Zorgcentrum | 2026-12-31 |
 | Game (Robot Roguelite) | SoyPro12/curly-octo-sniffle | Game | 2026-12-28 |
-| Wifi checker | SoyPro12/wifi-checker | Wifi checker | 2026-12-28 |
-| PC Checker | SoyPro12/pc-checker (privé) | zie de CLAUDE.md van het project | 2026-12-28 |
+| Wifi checker | SoyPro12/wifi-checker | Wifi checker | 2026-12-31 |
+| PC Checker | SoyPro12/pc-checker (privé) | zie de CLAUDE.md van het project | 2026-12-31 |
 
 Privéprojecten die nog niet openbaar genoemd zijn, staan niet in deze tabel maar in het projectgeheugen van Skills.
 
@@ -24,11 +24,13 @@ Privéprojecten die nog niet openbaar genoemd zijn, staan niet in deze tabel maa
 5. Installeert het script een skill niet (archify, archify-pr, find-skills), gebruik dan het commando uit de superprompt. In een cloud-sessie is `archify.si` niet bereikbaar; installeer archify dan vanuit `tt-a1i/archify`. De skill `playwright-cli` installeer je met `npx -y @playwright/cli@latest install --skills=claude`.
 6. Schrijf `vault-updates/JJJJ-MM-DD-superprompt.md`, draai de controles van het project en open een PR. Zet de datum in de tabel.
 
+Koos Jonas in een project andere werkinstructies, zet dan `<!-- uitrol: eigen werkinstructies -->` in de `CLAUDE.md` van dat project. Het script laat ze dan staan en meldt het. Voedselverspilling heeft die markering: daar worden oude regels genegeerd en niet geschrapt.
+
 De Game-repo is groot: haal hem op met `--filter=blob:none --no-checkout` en `git sparse-checkout`.
 
 ## Nog mee te nemen bij de volgende uitrol
 
-- 2026-12-31: de regel over claude-code-setup onder "Basis-skills" zegt niet meer dat de automation-recommender "nu één keer" moet draaien. Jonas koos om dit met de volgende wijziging mee te nemen in plaats van er een aparte uitrol voor te doen. Pas de regel per project met de hand aan (het script wijzigt bestaande regels niet) en haal dit punt weg als het overal staat. KitchenAid en skills-library hebben al een eigen, aangepaste regel.
+- Game: de werkinstructies van 2026-12-31 (vier regels voor elk model, en de regels over planning, kleine wijzigingen, Humanizer, diagrammen en claude-code-setup). Jonas vroeg om de Game die dag over te slaan.
 
 ## Nog door Jonas zelf te doen, één keer per toestel
 

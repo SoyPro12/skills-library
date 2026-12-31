@@ -6,7 +6,7 @@ Gebruik: python3 scripts/uitrol.py <pad naar repo> [--map "<projectmap in de vau
 Alles komt uit superprompt.md, zodat er maar een bron is. Het script regelt:
 - .claude/settings.json: plugins, marketplaces en modelSettings (vult aan, verwijdert niets)
 - .mcp.json: haalt Playwright MCP eruit, want de Playwright CLI vervangt die
-- CLAUDE.md: het Fable-blok, ontbrekende regels onder "Basis-skills" en aanvullingen op bestaande regels, de korte vault-sectie
+- CLAUDE.md: de werkinstructies (voor elk model en voor Fable), ontbrekende regels onder "Basis-skills" en aanvullingen op bestaande regels, de korte vault-sectie
 - CLAUDE.md: de sectie "Research library" (een eigen sectie van het project blijft staan)
 - .claude/skills/vault-bijwerken/SKILL.md (maakt hem als hij ontbreekt en neemt eigen vault-regels over)
 Het meldt wat met de hand moet, zoals skills die `npx skills` installeert.
@@ -17,6 +17,8 @@ from pathlib import Path
 
 SP = (Path(__file__).resolve().parent.parent / "superprompt.md").read_text(encoding="utf-8")
 VAULT = r"C:\Users\jonas\Obsidian Vault\Obsidian Vault"
+# Staat dit in een CLAUDE.md, dan koos Jonas daar andere werkinstructies en blijft het script ervan af.
+EIGEN = "<!-- uitrol: eigen werkinstructies -->"
 WSL = "/mnt/c/Users/jonas/Obsidian Vault/Obsidian Vault"
 
 ap = argparse.ArgumentParser()
@@ -24,7 +26,7 @@ ap.add_argument("repo", type=Path)
 ap.add_argument("--map")
 ap.add_argument("--check", action="store_true")
 a = ap.parse_args()
-klaar, hand = [], []
+klaar, hand, let_op = [], [], []
 
 
 def deel(begin, eind):
@@ -52,7 +54,8 @@ def schrijf_json(pad, data, oud, wat):
         schrijf(pad, json.dumps(data, indent=2, ensure_ascii=False) + "\n", wat)
 
 
-fable = deel("Instructions for Fable", "\n\n2. Zet het blok").strip()
+algemeen = deel("For every model:", "\n\nInstructions for Fable").split("\n", 1)[1].strip()
+fable = deel("Instructions for Fable", "\n\n2. Zet de regels").strip()
 installatie = deel("4. Installeer", "5. Voeg aan CLAUDE.md")
 regels = {}
 for r in re.findall(r"(?m)^   - (.+)$", deel("5. Voeg aan CLAUDE.md", "6. Wacht")):
@@ -95,15 +98,27 @@ c = lees("CLAUDE.md")
 if not c:
     sys.exit("Geen CLAUDE.md: maak die eerst aan met een korte beschrijving van het project.")
 blok = re.search(r"Instructions for Fable.*?(?=\n```)", c, re.S)
-if blok:
+twee_blokken = f"Voor elk model:\n\n```\n{algemeen}\n```\n\nAlleen voor Fable 5.2:\n\n```\n{fable}\n```"
+if EIGEN in c:
+    let_op.append("CLAUDE.md: eigen werkinstructies, niet aangepast. Kijk zelf of er iets nieuws in moet")
+elif blok:
+    kop = re.search(r"(?m)^Voor elk model:$", c[:blok.start()])
+    algemeen_blok = re.compile(r"\n\n```\n(.*?)\n```", re.S).match(c, kop.end()) if kop else None
     c = c[:blok.start()] + fable + c[blok.end():]
+    if algemeen_blok:
+        c = c[:algemeen_blok.start(1)] + algemeen + c[algemeen_blok.end(1):]
+    elif kop:
+        let_op.append("CLAUDE.md: eigen tekst onder \"Voor elk model\", niet aangepast. Kijk zelf of er iets nieuws in moet")
+    else:  # oude indeling: alles in een Fable-blok
+        c = c.replace("```\n" + fable + "\n```", twee_blokken, 1)
+        c = c.replace("## Werkinstructies (Fable 5.2)", "## Werkinstructies", 1)
 else:
-    c = c.rstrip() + "\n\n## Werkinstructies (Fable 5.2)\n\nLetterlijk uit `fable-prompt.md` in skills-library. " \
-        "Pas de tekst niet aan; wijzigingen gebeuren daar.\n\n```\n" + fable + "\n```\n"
+    c = c.rstrip() + "\n\n## Werkinstructies\n\nLetterlijk uit `fable-prompt.md` in skills-library. " \
+        "Pas de tekst niet aan; wijzigingen gebeuren daar.\n\n" + twee_blokken + "\n"
 
 if not re.search(r"(?i)basis-skills", c) and len([n for n in regels if n.lower() in c.lower()]) < 5:
     c = c.rstrip() + "\n\n## Basis-skills\n"
-voor_jonas = lambda t: t.replace("Vraag mij", "Vraag Jonas").replace("zonder mijn ja", "zonder Jonas' ja")
+voor_jonas = lambda t: t.replace("Vraag mij", "Vraag Jonas").replace("zonder mijn ja", "zonder Jonas' ja").replace("chatantwoorden aan mij", "chatantwoorden aan Jonas")
 # Aanvulling op een regel die het project al heeft: (skill, herkenning, begin van de aanvulling)
 for naam, herkenning, begin in [("Playwright", "`playwright-cli`", "Gebruik daarvoor de skill"),
                                 ("claude-code-setup", "/doctor prompt-audit", "Vraag mij dan ook")]:
@@ -167,13 +182,15 @@ if not sectie:
     c = c.rstrip() + "\n\n" + bibliotheek + "\n"
 elif "Earlier research is in the public repository" in sectie[0]:
     c = c[:sectie.start()] + bibliotheek + "\n" + ("\n" if c[sectie.end():] else "") + c[sectie.end():]
-schrijf("CLAUDE.md", c, "Fable-blok, basis-skills, vault en onderzoeksbibliotheek")
+schrijf("CLAUDE.md", c, "werkinstructies, basis-skills, vault en onderzoeksbibliotheek")
 
 if ".claude/settings.local.json" not in lees(".gitignore"):
     schrijf(".gitignore", (lees(".gitignore").rstrip() + "\n.claude/settings.local.json\n").lstrip(), "lokale instellingen")
 
 for k in klaar:
     print(("ontbreekt  " if a.check else "bijgewerkt ") + k)
+for n in let_op:
+    print("let op     " + n)
 for h in hand:
     print("met de hand " + h)
 if not klaar and not hand:
