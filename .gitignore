@@ -3,3 +3,6 @@ __pycache__/
 
 # Playwright CLI: snapshots en logs (kunnen gevoelige gegevens bevatten)
 .playwright-cli/
+
+# Typebestanden die Claude Code zelf bij een mod zet
+mods/*/.claude-plugin/types/
