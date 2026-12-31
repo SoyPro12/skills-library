@@ -23,13 +23,13 @@ Privéprojecten die nog niet openbaar genoemd zijn, staan niet in deze tabel maa
 5. Installeert het script een skill niet (archify, archify-pr, find-skills), gebruik dan het commando uit de superprompt. In een cloud-sessie is `archify.si` niet bereikbaar; installeer archify dan vanuit `tt-a1i/archify`. De skill `playwright-cli` installeer je met `npx -y @playwright/cli@latest install --skills=claude`.
 6. Schrijf `vault-updates/JJJJ-MM-DD-superprompt.md`, draai de controles van het project en open een PR. Zet de datum in de tabel.
 
+De Game-repo is groot: haal hem op met `--filter=blob:none --no-checkout` en `git sparse-checkout`.
+
 ## Nog mee te nemen bij de volgende uitrol
 
 - 2026-12-31: de regel over claude-code-setup onder "Basis-skills" zegt niet meer dat de automation-recommender "nu één keer" moet draaien. Jonas koos om dit met de volgende wijziging mee te nemen in plaats van er een aparte uitrol voor te doen. Pas de regel per project met de hand aan (het script wijzigt bestaande regels niet) en haal dit punt weg als het overal staat. KitchenAid en skills-library hebben al een eigen, aangepaste regel.
 
-De Game-repo is groot: haal hem op met `--filter=blob:none --no-checkout` en `git sparse-checkout`.
-
-Nog door Jonas zelf te doen, één keer per toestel:
+## Nog door Jonas zelf te doen, één keer per toestel
 
 - Context7 aanmelden via `/mcp`.
 - `npx claude-mem telemetry disable` draaien, en `"CLAUDE_MEM_AUTO_UPDATE": "false"` zetten in `~/.claude-mem/settings.json`.
