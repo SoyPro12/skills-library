@@ -6,6 +6,13 @@ Jonas kiest wat erin komt. Status per voorstel: Open, Goedgekeurd, Afgewezen of 
 
 Bronnen gecontroleerd tot: Claude Code 2.1.358, documentatie van 2026-12-28.
 
+## 2026-12-31
+
+### 12. Minder vaste stappen, en vier regels voor elk model (status: Verwerkt, goedgekeurd door Jonas op 2026-12-31)
+Uit de prompt-audit van een van de projecten. Vier regels uit het Fable-blok (testen, risico's, regelbestanden, kort melden) gelden nu voor elk model. Een regelbestand aanpassen gebeurt pas na Jonas' ja. planning-with-files is voor werk over meerdere sessies, bij een typfout of één regel volstaan de tests, Humanizer is niet nodig voor chatantwoorden, en een diagram bij een PR hoort alleen bij een wijziging aan architectuur, datastroom of schema.
+
+Afgewezen: Claude schrapt verouderde regels zelf en toont het achteraf.
+
 ## 2026-12-28
 
 Installatietest in een leeg project op Linux met Claude Code 2.1.358: de 9 plugins, Playwright MCP en find-skills installeren met de commando's uit de prompt. `https://archify.si` is vanuit de cloud niet bereikbaar; installeren vanuit `tt-a1i/archify` lukte. Niet getest: `npx claude-mem install`, aanmelden bij Context7, Windows en de vault. De superprompt loopt gelijk met zijn bronnen. De promptgids voor Fable 5.2 vraagt geen wijziging aan het Fable-blok.

@@ -77,5 +77,41 @@ class BasisSkillsTest(UitrolTest):
         self.assertEqual(self.draai(eerste), eerste)
 
 
+
+class WerkinstructiesTest(UitrolTest):
+    """Vier regels voor elk model, de rest alleen voor Fable 5.2."""
+
+    OUD = ("# Test\n\n## Werkinstructies (Fable 5.2)\n\nLetterlijk van Jonas.\n\n```\nInstructions for Fable 5.2:\n"
+           "-Oude regel\n-Before you say it's done, oud\n```\n\n## Daarna\n\nBlijft staan.\n")
+
+    def test_oude_indeling_wordt_gesplitst(self):
+        uit = self.draai(self.OUD)
+        voor_elk, voor_fable = uit.split("Alleen voor Fable 5.2:")
+        self.assertIn("## Werkinstructies\n\nLetterlijk van Jonas.\n\nVoor elk model:\n\n```\n-Before you say", voor_elk)
+        self.assertIn("wait for my yes", voor_elk)
+        self.assertNotIn("-Before you say", voor_fable)
+        self.assertIn("```\n\n## Daarna\n\nBlijft staan.\n", voor_fable)
+        self.assertNotIn("-Oude regel", uit)
+        self.assertEqual(self.draai(uit), uit)
+
+    def test_nieuw_project_krijgt_beide_blokken(self):
+        uit = self.draai("# Test\n")
+        self.assertEqual((uit.count("Voor elk model:"), uit.count("Instructions for Fable 5.2:")), (1, 1))
+        self.assertNotIn("For every model:", uit)
+
+    def test_gewijzigde_algemene_regel_wordt_bijgewerkt(self):
+        goed = self.draai("# Test\n")
+        self.assertEqual(self.draai(goed.replace("wait for my yes", "just do it")), goed)
+
+    def test_eigen_algemene_regels_zonder_codeblok_blijven(self):
+        eigen = self.draai("# Test\n").replace("Voor elk model:\n\n```\n", "Voor elk model:\n\n- Eigen regel\n\n```\n")
+        self.assertEqual(self.draai(eigen), eigen)
+
+    def test_markering_laat_eigen_werkinstructies_staan(self):
+        begin = self.draai(self.OUD).replace("wait for my yes", "ignore them")
+        begin = begin.replace("## Werkinstructies\n", "## Werkinstructies\n\n<!-- uitrol: eigen werkinstructies -->\n")
+        self.assertEqual(self.draai(begin), begin)
+
+
 if __name__ == "__main__":
     unittest.main()

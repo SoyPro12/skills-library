@@ -2,7 +2,7 @@
 
 Eén prompt om een nieuw project in één keer op te zetten. Plak hem in de eerste sessie van het project (Claude Code, in de map van het project, op Jonas' laptop). Hij doet vier dingen:
 
-1. **Werkinstructies voor Fable 5.2** uit [fable-prompt.md](fable-prompt.md), letterlijk overgenomen en ook in `CLAUDE.md` gezet.
+1. **Werkinstructies** (voor elk model, en extra voor Fable 5.2) uit [fable-prompt.md](fable-prompt.md), letterlijk overgenomen en ook in `CLAUDE.md` gezet.
 2. **Basis-skills** uit [setup-prompt.md](setup-prompt.md) (stap 1 tot 3 van die prompt, letterlijk): installeren op projectniveau en gebruiksregels in `CLAUDE.md`. superpowers staat er bewust niet in.
 3. **Obsidian-vault bijhouden**: een projectmap in `C:\Users\jonas\Obsidian Vault\Obsidian Vault` met hub, beslissingen, logboek en architectuur, gekoppeld via [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian), en een skill `/vault-bijwerken` met een korte regel in `CLAUDE.md` zodat elke sessie de vault bijwerkt.
 4. **Onderzoeksbibliotheek**: het project kijkt eerst in de [index van research-agent](https://github.com/SoyPro12/research-agent/blob/main/INDEX.md) voor het iets opnieuw onderzoekt. De tekst komt in `CLAUDE.md`. In de projectinstructies op claude.ai plakt Jonas hem zelf, want Claude kan die instellingen niet wijzigen.
@@ -15,7 +15,7 @@ Deel 1 en 2 zijn kopieën. **Wijzigt [setup-prompt.md](setup-prompt.md) of [fabl
 
 - Gelijk met setup-prompt.md van: 2026-12-31
 - Gelijk met fable-prompt.md van: 2026-12-31
-- Laatst bijgewerkt: 2026-12-31 (automation-recommender: eerste keer hoort bij de opzet; regelbestanden: eerst voorstellen, dan Jonas' ja)
+- Laatst bijgewerkt: 2026-12-31 (automation-recommender: eerste keer hoort bij de opzet; regelbestanden: eerst voorstellen, dan Jonas' ja; vier werkregels voor elk model; planning, review, Humanizer en diagrammen alleen waar ze nodig zijn)
 
 ## Over claude-obsidian op Windows
 
@@ -24,25 +24,27 @@ claude-obsidian schrijft alleen in de vault vanuit WSL, Linux of macOS. Op gewoo
 ## Prompt
 
 ```
-Zet dit nieuwe project volledig op (Jonas, antwoord in het Nederlands). Er zijn vier delen: mijn werkinstructies voor Fable 5.2, mijn basis-skills, een Obsidian-vault die het project altijd up to date houdt, en mijn onderzoeksbibliotheek. Werk alle delen af zonder tussendoor te stoppen, behalve waar ik hieronder om mijn ja vraag.
+Zet dit nieuwe project volledig op (Jonas, antwoord in het Nederlands). Er zijn vier delen: mijn werkinstructies, mijn basis-skills, een Obsidian-vault die het project altijd up to date houdt, en mijn onderzoeksbibliotheek. Werk alle delen af zonder tussendoor te stoppen, behalve waar ik hieronder om mijn ja vraag.
 
-DEEL 1: WERKINSTRUCTIES (FABLE 5.2)
+DEEL 1: WERKINSTRUCTIES
 
 1. Volg vanaf nu deze instructies, letterlijk zoals ze hier staan:
+
+For every model:
+-Before you say it's done, run the tests and show me the output. If something is missing or broken, tell me instead of working around it
+-Work through ordinary obstacles such as errors and timeouts. Leave deliberate blocks alone and tell me about them, and still ask before risky or destructive actions
+-In CLAUDE.md and other rule files, propose removing outdated cautions, strict style rules and "think less" lines: show me the diff and wait for my yes before you change them. Keep rules that protect data, secrets or production
+-Before you start, say in a line what you're about to do; brief updates while you work help the user follow along. Close with a short recap that stands on its own (what you found, what you did, and what's next), so a reader who only sees the last message has the full picture
 
 Instructions for Fable 5.2:
 Fable 5.2
 -Effort lv High
 -Every thread that runs on Fable 5.2 gets effort level high: start each new Fable thread with effort high, and if a Fable thread is running at a lower level, switch it to high before it does any work
--Before you say it's done, run the tests and show me the output. If something is missing or broken, tell me instead of working around it
 -Please avoid stopping while you still owe work the user asked for. Be persistent and do not stop unless needed. While status notes are welcome, as is clarifying with the user on open decisions, carry on with work that does not depend on the user's answer without unnecessary stops
--Work through ordinary obstacles such as errors and timeouts. Leave deliberate blocks alone and tell me about them, and still ask before risky or destructive actions
--In CLAUDE.md and other rule files, propose removing outdated cautions, strict style rules and "think less" lines, and wait for my yes before changing them. Keep rules that protect data, secrets or production
 -This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it. Disregard this for minimal changes
 -I let you decide when to delegate
--Before you start, say in a line what you're about to do; brief updates while you work help the user follow along. Close with a short recap that stands on its own (what you found, what you did, and what's next), so a reader who only sees the last message has the full picture
 
-2. Zet het blok hierboven letterlijk in CLAUDE.md (maak het aan als het niet bestaat), in een sectie "Werkinstructies (Fable 5.2)", zodat elke volgende sessie het ook volgt. Pas de tekst niet aan. Zet daarnaast in `.claude/settings.json` (behoud wat er al staat) `"modelSettings": { "claude-fable-5-2": { "effortLevel": "high" } }`, zodat elke sessie op Fable 5.2 met effort high start.
+2. Zet de regels hierboven letterlijk in CLAUDE.md (maak het aan als het niet bestaat), in een sectie "Werkinstructies", zodat elke volgende sessie ze ook volgt. Gebruik twee codeblokken: onder "Voor elk model:" de vier regels na "For every model:", en onder "Alleen voor Fable 5.2:" alles vanaf "Instructions for Fable 5.2:". Pas de tekst niet aan. Zet daarnaast in `.claude/settings.json` (behoud wat er al staat) `"modelSettings": { "claude-fable-5-2": { "effortLevel": "high" } }`, zodat elke sessie op Fable 5.2 met effort high start.
 
 DEEL 2: BASIS-SKILLS
 
@@ -68,15 +70,15 @@ Installeer mijn basis-skills op projectniveau, zodat ze in de repo vastliggen, e
    Lukt een installatie niet, ga dan door met de rest en meld aan het einde wat mislukte en waarom.
 
 5. Voeg aan CLAUDE.md (maak het aan als het niet bestaat) een sectie "Basis-skills" toe met deze regels, aangepast aan wat dit project doet:
-   - planning-with-files: gebruik bij elke taak van meer dan een paar stappen; hou plan, bevindingen en voortgang bij in bestanden in plaats van alleen in de chat.
-   - agent-skills: volg deze skills bij het bouwen: eerst een korte spec, test-driven werken, en een code review voor je iets als klaar meldt.
+   - planning-with-files: gebruik als werk over meerdere sessies loopt; hou plan, bevindingen en voortgang bij in bestanden in plaats van alleen in de chat.
+   - agent-skills: volg deze skills bij het bouwen: eerst een korte spec, test-driven werken, en een code review voor je iets als klaar meldt. Bij een kleine wijziging, zoals een typfout of één regel, volstaan de tests.
    - claude-mem / mem-search: zoek bij de start van een taak in het geheugen naar eerdere beslissingen en werk over dit onderwerp; herhaal geen werk dat al gedaan is.
    - Playwright: test elke wijziging aan een web-app of pagina in een echte browser en bekijk het resultaat voor je zegt dat het werkt. Gebruik daarvoor de skill `playwright-cli`. Ontbreekt het commando op dit toestel, installeer het dan met `npm install -g @playwright/cli@latest`.
    - Context7: zoek de actuele documentatie op voor je code schrijft of een fout zoekt in code die een externe library, framework of SDK gebruikt, en altijd bij een API die sinds je training veranderd kan zijn. Vermeld de versie die dit project gebruikt.
-   - Humanizer: haal elke tekst voor mensen (README, documentatie, berichten, UI-teksten) door Humanizer voor je hem oplevert.
+   - Humanizer: haal elke tekst voor mensen (README, documentatie, berichten, UI-teksten) door Humanizer voor je hem oplevert. Voor chatantwoorden aan mij hoeft dat niet.
    - obsidian-skills: notities voor mijn Obsidian-vault schrijf je in Obsidian-flavored Markdown (wikilinks, callouts, properties); gebruik Bases en Canvas waar dat past.
    - claude-obsidian: gebruik het wanneer onderzoek, artikels of beslissingen van dit project in mijn Obsidian-vault moeten landen: gelinkte notities met bronnen, en af en toe de health check (dode links, wezen). Schrijf nooit in mappen die gesynchroniseerd of overschreven worden.
-   - archify: maak een diagram bij de start van het project of van een grote wijziging (plan of architectuur), en met `archify-pr` bij het voorbereiden van een PR met een grote diff.
+   - archify: maak een diagram bij de start van het project of van een grote wijziging (plan of architectuur), en met `archify-pr` bij een PR die de architectuur, een datastroom of een schema verandert.
    - find-skills: als een taak om een vaardigheid vraagt die het project nog niet heeft, zoek dan eerst met find-skills (skills.sh en `npx skills find`) naar een bestaande skill. Toon mij de beste opties met installaties en GitHub-sterren, en installeer niets zonder mijn ja.
    - Elephant-Goldfish Model (EGM): laat een spec of plan met ontwerpkeuzes nalezen voor je begint te bouwen, met `/egm:egm-review <pad>`. Gebruik `/egm:egm-review-loop` voor teksten die geen code zijn en `/egm:egm-drift-report <map met docs>` bij een mijlpaal. Het is een reviewstap naast agent-skills en planning-with-files, geen tweede manier van plannen.
    - SkillSpector: scan elke skill of plugin van buitenaf voor je hem installeert, met `skillspector scan <map of GitHub-link> --no-llm`, en toon het resultaat bij het voorstel. Een schone scan is geen garantie. Ontbreekt het commando op dit toestel, installeer het dan met `uv tool install --python 3.13 skillspector`.

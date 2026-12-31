@@ -3,7 +3,7 @@
 
 Gebruik: python3 scripts/controleer_sync.py [map met de promptbestanden]
 
-- Het Fable-blok in superprompt.md moet letterlijk dat van fable-prompt.md zijn.
+- De werkinstructies in superprompt.md moeten letterlijk die van fable-prompt.md zijn.
 - Stap 3 tot 5 van superprompt.md moeten stap 1 tot 3 van setup-prompt.md zijn.
 
 Eindigt met code 1 en toont het verschil als iets niet klopt. Wijzigt niets.
@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-FABLE_START = "Instructions for Fable 5.2:"
+FABLE_START = "For every model:"
 STAPPEN = {1: 3, 2: 4, 3: 5}  # stap in setup-prompt.md: stap in superprompt.md
 
 
