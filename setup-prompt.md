@@ -2,7 +2,7 @@
 
 Plak de prompt hieronder in de eerste sessie van een nieuw project (Claude Code, in de map van het project). Hij installeert de basislijst uit [baseline.md](baseline.md) op projectniveau en schrijft in `CLAUDE.md` wanneer het project elke skill moet gebruiken.
 
-Laatst bijgewerkt: 2026-12-28. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
+Laatst bijgewerkt: 2026-12-31. Komt er een skill bij in baseline.md, voeg hem dan hier toe in stap 2 en 3 en pas deze datum aan. superpowers staat bewust niet in deze prompt.
 
 Stap 1 tot 3 staan ook letterlijk in [superprompt.md](superprompt.md) (daar stap 3 tot 5). Pas je hier iets aan, doe dat daar ook en zet de datum "Gelijk met setup-prompt.md" in superprompt.md op vandaag.
 
@@ -42,7 +42,7 @@ Zet dit project op met mijn basis-skills (Jonas, antwoord in het Nederlands). In
    - Elephant-Goldfish Model (EGM): laat een spec of plan met ontwerpkeuzes nalezen voor je begint te bouwen, met `/egm:egm-review <pad>`. Gebruik `/egm:egm-review-loop` voor teksten die geen code zijn en `/egm:egm-drift-report <map met docs>` bij een mijlpaal. Het is een reviewstap naast agent-skills en planning-with-files, geen tweede manier van plannen.
    - SkillSpector: scan elke skill of plugin van buitenaf voor je hem installeert, met `skillspector scan <map of GitHub-link> --no-llm`, en toon het resultaat bij het voorstel. Een schone scan is geen garantie. Ontbreekt het commando op dit toestel, installeer het dan met `uv tool install --python 3.13 skillspector`.
    - skill-creator: als een werkwijze in dit project voor de tweede keer terugkomt, stel voor er een skill van te maken.
-   - claude-code-setup: draai de automation-recommender nu één keer en opnieuw als het project sterk verandert. Vraag mij dan ook om `/doctor prompt-audit` te draaien, en pas niets aan zonder mijn ja.
+   - claude-code-setup: draai de automation-recommender opnieuw als het project sterk verandert (de eerste keer gebeurt bij de opzet). Vraag mij dan ook om `/doctor prompt-audit` te draaien, en pas niets aan zonder mijn ja.
    - plugins op een nieuw toestel: ontbreken de plugins uit `.claude/settings.json` in `claude plugin list` (nieuw toestel of nieuwe kloon), voeg dan elke marketplace uit `extraKnownMarketplaces` toe met `claude plugin marketplace add <repo>` en installeer elke plugin uit `enabledPlugins` met `claude plugin install <plugin>@<marketplace> --scope project`. Vraag mij daarna om `/reload-plugins` te draaien. In een cloud-sessie hoeft dit niet.
 
 4. Draai nu de claude-code-setup automation-recommender op dit project en toon mij de aanbevelingen. Voer ze niet uit zonder mijn ja.
