@@ -13,4 +13,8 @@ bijgewerkt: 2026-12-31
 
 ## Voor de hub (open punten)
 
-- Twee keuzes voor Jonas: de verouderde regel over de automation-recommender in de superprompt, en PC Checker in de uitroltabel.
+- Eén keuze voor Jonas: PC Checker in de uitroltabel.
+
+## Voor Beslissingen.md
+
+- 2026-12-31: de verouderde regel over de automation-recommender is aangepast in `setup-prompt.md` en `superprompt.md`. Jonas koos om hem pas bij de volgende wijziging van de superprompt naar de andere projecten uit te rollen. Het punt staat in `uitrol.md`.
