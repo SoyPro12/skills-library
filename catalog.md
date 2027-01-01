@@ -1,6 +1,6 @@
 # Catalogus
 
-GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar minste sterren. Momentopname van 2026-12-28 (Orca, Paperclip, Autoresearch en God's Eye View: 2026-12-30; OpenEvolve, EverOS en Reflexio: 2026-12-31). Bij een skill of plugin uit een groter repo (skill-creator, claude-code-setup, shadcn, copywriting) staan de sterren van dat hele repo.
+GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar minste sterren. Momentopname van 2026-12-28 (Orca, Paperclip, Autoresearch en God's Eye View: 2026-12-30; OpenEvolve en EverOS: 2026-12-31). Bij een skill of plugin uit een groter repo (skill-creator, claude-code-setup, shadcn, copywriting) staan de sterren van dat hele repo.
 
 ## Browser, web en scraping
 | Naam | ★ Stars | Repo | Wat het doet |
@@ -73,7 +73,6 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | planning-with-files | 28.840 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Persistente planning in bestanden voor lange taken |
 | Elephant-Goldfish Model (EGM) | 27.788 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Laat een spec of plan nalezen door reviewers zonder het gesprek; ook een drift-rapport tussen docs en code |
 | EverOS | 14.243 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | Geheugen in Markdown-bestanden dat Claude Code, Codex en andere agents kunnen delen; lokaal of in de cloud, lokaal is een LLM-sleutel of Ollama nodig. Overlapt met claude-mem |
-| Reflexio | 420 | [ReflexioAI/reflexio](https://github.com/ReflexioAI/reflexio) | Zet correcties van gebruikers om in regels die een agent later opzoekt, bedoeld voor wie zelf agents bouwt. Voor Claude Code bestaat de plugin [claude-smart](https://github.com/ReflexioAI/claude-smart) (810 ★). Overlapt met claude-mem |
 
 ## LLM-toegang en routing
 | Naam | ★ Stars | Repo | Wat het doet |
