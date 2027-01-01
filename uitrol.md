@@ -24,7 +24,7 @@ Privéprojecten die nog niet openbaar genoemd zijn, staan niet in deze tabel maa
 5. Installeert het script een skill niet (archify, archify-pr, find-skills), gebruik dan het commando uit de superprompt. In een cloud-sessie is `archify.si` niet bereikbaar; installeer archify dan vanuit `tt-a1i/archify`. De skill `playwright-cli` installeer je met `npx -y @playwright/cli@latest install --skills=claude`.
 6. Schrijf `vault-updates/JJJJ-MM-DD-superprompt.md`, draai de controles van het project en open een PR. Zet de datum in de tabel.
 
-Koos Jonas in een project andere werkinstructies, zet dan `<!-- uitrol: eigen werkinstructies -->` in de `CLAUDE.md` van dat project. Het script laat ze dan staan en meldt het. Voedselverspilling heeft die markering: daar worden oude regels genegeerd en niet geschrapt.
+Koos Jonas in een project andere werkinstructies, zet dan `<!-- uitrol: eigen werkinstructies -->` in de `CLAUDE.md` van dat project. Het script laat ze dan staan en meldt het. Op dit moment heeft geen enkel project die markering.
 
 De Game-repo is groot: haal hem op met `--filter=blob:none --no-checkout` en `git sparse-checkout`.
 

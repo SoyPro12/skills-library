@@ -14,6 +14,22 @@ Vaste opdracht van Jonas (2026-12-24): wat er in [superprompt.md](superprompt.md
 - Werk per project met een branch en een pull request. Merge alleen als Jonas dat vraagt: in KitchenAid zet een merge de app live.
 - De wekelijkse controle (maandag 9:12) vangt op wat gemist is en zoekt nieuwe repo's.
 
+## Thuisbasis (proef)
+
+Deze repo is de thuisbasis voor werk over meerdere projecten. Plan en uitslag: [thuisbasis.md](thuisbasis.md). De proef loopt met twee projecten:
+
+- KitchenAid: `../kitchenaid` (Wazig-be/kitchenaid)
+- Wifi checker: `../wifi-checker` (SoyPro12/wifi-checker)
+
+Zo werk je vanuit deze map aan een ander project:
+
+- Lees eerst de `CLAUDE.md` van dat project. Die laadt hier niet vanzelf, en de regels van het project gaan voor.
+- De hooks en de geblokkeerde acties van het project werken hier niet, ook niet de blokkade op `.env`. Lees hier dus nooit `.env`-bestanden van een project, en bouw, migreer of push niet vanuit deze map. Start daarvoor een sessie in het project zelf. De uitrol hierboven is de uitzondering: die loopt per project via een branch en een pull request.
+- Gebruik de skills van het project, ook `vault-bijwerken`: de versie hier schrijft in de vaultmap van Skills.
+- Privéprojecten staan niet in dit bestand. Hun paden horen in `CLAUDE.local.md`, dat git negeert.
+
+De regels die overal gelden staan in [kern.md](kern.md). Wijzig je `superprompt.md` of `fable-prompt.md`, werk `kern.md` dan in dezelfde pull request bij; `tests/test_kern.py` controleert dat.
+
 ## Werkinstructies
 
 Letterlijk uit `fable-prompt.md` in skills-library. Pas de tekst niet aan; wijzigingen gebeuren daar.
