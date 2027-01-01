@@ -41,7 +41,7 @@ Verder:
 
 | Waar | Hoe de gedeelde regels er komen | Stand |
 |---|---|---|
-| Laptop | één regel in `C:\Users\jonas\.claude\CLAUDE.md` | werkt op Linux, nog niet getest op Windows |
+| Laptop | één regel in `C:\Users\jonas\.claude\CLAUDE.md` | staat aan sinds 2027-01-01; getest op Windows in KitchenAid en Wifi checker. De blokkade op `.env` is daar niet apart getest |
 | Cloud-thread met `skills-library` en het project eraan | Claude laadt de `CLAUDE.md` en skills van elke repo | werkt al, gezien in de thread van deze proef |
 | Cloud-sessie of geplande taak met alleen het project | een setup-script in de cloudomgeving zet `kern.md` klaar | volgt uit de documentatie, nog niet getest |
 
@@ -55,7 +55,7 @@ Hang `skills-library` niet aan de nachtelijke taken van KitchenAid. Een cloud-se
    @~/projects/skills-library/kern.md
    ```
 
-   Start een nieuwe sessie in `kitchenaid` en in `wifi-checker` en kijk met `/context` of `kern.md` bij de geladen bestanden staat. De regel werkt meteen in elke map op de laptop, dus ook buiten deze twee projecten. Haal hem weg om de proef te stoppen.
+   Start een nieuwe sessie in `kitchenaid` en in `wifi-checker` en kijk met `/context` of `kern.md` bij de geladen bestanden staat. De regel werkt meteen in elke map op de laptop, dus ook buiten deze twee projecten. Haal hem weg om de proef te stoppen. Een wijziging aan `kern.md` komt pas op de laptop na een `git pull` in `skills-library`.
 2. Cloud: zet dit als setup-script in de omgeving. Het geldt voor elke nieuwe cloud-sessie in die omgeving, en een wijziging aan `kern.md` komt er na ongeveer twee dagen door.
 
    ```bash
