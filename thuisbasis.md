@@ -43,7 +43,7 @@ Verder:
 |---|---|---|
 | Laptop | één regel in `C:\Users\jonas\.claude\CLAUDE.md` | staat aan sinds 2027-01-01; getest op Windows in KitchenAid en Wifi checker. De blokkade op `.env` is daar niet apart getest |
 | Cloud-thread met `skills-library` en het project eraan | Claude laadt de `CLAUDE.md` en skills van elke repo | werkt al, gezien in de thread van deze proef |
-| Cloud-sessie of geplande taak met alleen het project | een setup-script in de cloudomgeving zet `kern.md` klaar | staat aan sinds 2027-01-01. Het script liep zonder fout in twee geplande taken (backlog-agent en PR babysitter), en die taken en de nachtelijke ronde werkten normaal af. Of Claude `kern.md` daar ook laadt, is nog niet gezien: de logs tonen dat niet |
+| Cloud-sessie of geplande taak met alleen het project | een setup-script in de cloudomgeving zet `kern.md` klaar | staat aan sinds 2027-01-01. Het script liep zonder fout in twee geplande taken (backlog-agent en PR babysitter), en die taken en de nachtelijke ronde werkten normaal af. Op 2027-01-02 zag Jonas met `/context` in een cloud-sessie van KitchenAid dat zowel `~/.claude/CLAUDE.md` als de `CLAUDE.md` van het project geladen was |
 
 Hang `skills-library` niet aan de nachtelijke taken van KitchenAid. Een cloud-sessie met meer dan één repo voert de hooks van geen enkele repo uit ([documentatie](https://code.claude.com/docs/en/cloud-environments)). In projectthreads werken die hooks nu ook al niet.
 
