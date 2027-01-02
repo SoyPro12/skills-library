@@ -43,7 +43,7 @@ Verder:
 |---|---|---|
 | Laptop | één regel in `C:\Users\jonas\.claude\CLAUDE.md` | staat aan sinds 2027-01-01; getest op Windows in KitchenAid en Wifi checker. De blokkade op `.env` is daar niet apart getest |
 | Cloud-thread met `skills-library` en het project eraan | Claude laadt de `CLAUDE.md` en skills van elke repo | werkt al, gezien in de thread van deze proef |
-| Cloud-sessie of geplande taak met alleen het project | een setup-script in de cloudomgeving zet `kern.md` klaar | volgt uit de documentatie, nog niet getest |
+| Cloud-sessie of geplande taak met alleen het project | een setup-script in de cloudomgeving zet `kern.md` klaar | staat aan sinds 2027-01-01. Het script liep zonder fout in twee geplande taken (backlog-agent en PR babysitter), en die taken en de nachtelijke ronde werkten normaal af. Op 2027-01-02 zag Jonas met `/context` in een cloud-sessie van KitchenAid dat zowel `~/.claude/CLAUDE.md` als de `CLAUDE.md` van het project geladen was |
 
 Hang `skills-library` niet aan de nachtelijke taken van KitchenAid. Een cloud-sessie met meer dan één repo voert de hooks van geen enkele repo uit ([documentatie](https://code.claude.com/docs/en/cloud-environments)). In projectthreads werken die hooks nu ook al niet.
 
@@ -59,8 +59,10 @@ Hang `skills-library` niet aan de nachtelijke taken van KitchenAid. Een cloud-se
 2. Cloud: zet dit als setup-script in de omgeving. Het geldt voor elke nieuwe cloud-sessie in die omgeving, en een wijziging aan `kern.md` komt er na ongeveer twee dagen door.
 
    ```bash
-   mkdir -p ~/.claude && curl -fsSL https://raw.githubusercontent.com/SoyPro12/skills-library/main/kern.md -o ~/.claude/CLAUDE.md || true
+   mkdir -p ~/.claude && curl -fsSL --retry 3 --max-time 30 https://raw.githubusercontent.com/SoyPro12/skills-library/main/kern.md -o ~/.claude/CLAUDE.md || true
    ```
+
+   Controle: start een nieuwe cloud-sessie met alleen KitchenAid en kijk met `/context` of `~/.claude/CLAUDE.md` bij de geladen bestanden staat.
 
 3. Werk een week zo. Loopt het goed, haal dan per project de gedeelde secties uit `CLAUDE.md` met een pull request die Jonas goedkeurt. Begin met Wifi checker. Aangepaste regels blijven in het project.
 4. Pas daarna `scripts/uitrol.py` en de wekelijkse controle aan. Anders zetten die de kopieën terug.
