@@ -1,6 +1,6 @@
 # Catalogus
 
-GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar minste sterren. Momentopname van 2026-12-28 (Orca, Paperclip, Autoresearch en God's Eye View: 2026-12-30). Bij een skill of plugin uit een groter repo (skill-creator, claude-code-setup, shadcn, copywriting) staan de sterren van dat hele repo.
+GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar minste sterren. Momentopname van 2026-12-28 (Orca, Paperclip, Autoresearch en God's Eye View: 2026-12-30; OpenEvolve en EverOS: 2026-12-31). Bij een skill of plugin uit een groter repo (skill-creator, claude-code-setup, shadcn, copywriting) staan de sterren van dat hele repo.
 
 ## Browser, web en scraping
 | Naam | ★ Stars | Repo | Wat het doet |
@@ -72,6 +72,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | find-skills | 45.411 | skill in [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Zoekt en installeert skills voor een taak via `npx skills` en skills.sh |
 | planning-with-files | 28.840 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Persistente planning in bestanden voor lange taken |
 | Elephant-Goldfish Model (EGM) | 27.788 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Laat een spec of plan nalezen door reviewers zonder het gesprek; ook een drift-rapport tussen docs en code |
+| EverOS | 14.243 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | Geheugen in Markdown-bestanden dat Claude Code, Codex en andere agents kunnen delen; lokaal of in de cloud, lokaal is een LLM-sleutel of Ollama nodig. Overlapt met claude-mem |
 
 ## LLM-toegang en routing
 | Naam | ★ Stars | Repo | Wat het doet |
@@ -86,6 +87,7 @@ GitHub-sterren zijn een prioriteit: per categorie gesorteerd van meeste naar min
 | Paperclip | 125.509 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | Dashboard dat een team van AI-agents aanstuurt: doelen, taken, budgetten en goedkeuringen |
 | Autoresearch | 103.451 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | Agent die 's nachts zelf experimenten draait op een kleine LLM-training en alleen verbeteringen houdt |
 | openmausbot | 33.445 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source bot met eigen virtuele machine |
+| OpenEvolve | 8.167 | [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | Open-source versie van DeepMinds AlphaEvolve: laat een LLM steeds nieuwe varianten van code of een prompt maken en houdt de best scorende. Werkt alleen als een script de score kan berekenen; kan op een Claude Code-login draaien |
 
 ## Security
 | Naam | ★ Stars | Repo | Wat het doet |
